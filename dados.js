@@ -36,9 +36,15 @@ const auth = {
 // ---------- Questões ----------
 
 async function carregarQuestoes() {
-  const linhas = ouErro(await db.from("questoes")
-    .select("id, prova, tema, capitulo, tipo, enunciado, alternativas, correta, explicacoes, comentario, revisar")
-    .order("id"));
+  // O Supabase devolve no máximo 1.000 linhas por consulta: busca em páginas até esgotar.
+  const PAGINA = 1000, linhas = [];
+  for (let de = 0; ; de += PAGINA) {
+    const lote = ouErro(await db.from("questoes")
+      .select("id, prova, tema, capitulo, tipo, enunciado, alternativas, correta, explicacoes, comentario, revisar")
+      .order("id").range(de, de + PAGINA - 1));
+    linhas.push(...lote);
+    if (lote.length < PAGINA) break;
+  }
   // Remove os campos nulos para manter o mesmo formato dos arquivos questoes/*.js
   return linhas.map((l) => Object.fromEntries(Object.entries(l).filter(([, v]) => v != null)));
 }

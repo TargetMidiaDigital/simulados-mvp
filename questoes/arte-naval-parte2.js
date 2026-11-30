@@ -6,6 +6,7 @@ QUESTOES.push(
     id: "artenaval-15",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 3 – Classificação dos Navios",
     enunciado: "O Prático Albuquerque recebeu a escala de serviço da Zona de Praticagem com navios mercantes de diversos tipos a serem manobrados. Com relação à classificação dos navios mercantes, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Navios de cabotagem são os destinados a realizar o transporte de cargas ou passageiros entre portos de diferentes países.",
@@ -27,6 +28,7 @@ QUESTOES.push(
     id: "artenaval-16",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 3 – Classificação dos Navios",
     tipo: "sequencia",
     enunciado: `Associe os termos da coluna A com as descrições da coluna B, com relação aos navios e embarcações de serviços especiais e às embarcações sem propulsão, de acordo com Maurílio M. Fonseca, no livro Arte Naval:
 
@@ -65,6 +67,7 @@ Sequência: (2) (1) (-) (3) (5) (4).`,
     id: "artenaval-17",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 3 – Classificação dos Navios",
     enunciado: "Com relação às características dos navios de guerra, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "Nos navios-aeródromos, o convés de voo é em ângulo, permitindo que os aviões desçam a um ângulo de 8 a 10 graus para bombordo da linha de centro do navio; nas operações de pouso e decolagem, o navio mantém a proa na direção de onde vem o vento, com velocidade suficiente para produzir um vento aparente no convés de cerca de 30 nós.",
@@ -86,6 +89,7 @@ Sequência: (2) (1) (-) (3) (5) (4).`,
     id: "artenaval-18",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 3 – Classificação dos Navios",
     tipo: "afirmativas",
     enunciado: `O Prático Sampaio foi designado para assessorar a manobra de um Navio de Desembarque de Carros de Combate (NDCC) que abicaria numa praia durante um exercício anfíbio. Com relação às características dos navios e embarcações de desembarque, de acordo com Maurílio M. Fonseca, no livro Arte Naval, analise as afirmativas abaixo:
 
@@ -112,6 +116,7 @@ IV) Verdadeira — art. 3.10.3: o NDCC é capaz de encalhar na praia para desemb
     id: "artenaval-19",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 3 – Classificação dos Navios",
     enunciado: "O Prático Menezes embarcou no navio mercante \"Serra Azul\", propulsado por turbina a vapor, para uma manobra de atracação que exigiria o uso frequente da máquina a ré. Sobre as máquinas propulsoras dos navios, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Nos navios a turbina, a potência em marcha a ré é limitada a 50% da potência em marcha a vante, o que confere aos navios a motor diesel superioridade de manobra, pois estes são reversíveis e desenvolvem praticamente a mesma potência nas marchas a vante e a ré.",
@@ -133,6 +138,7 @@ IV) Verdadeira — art. 3.10.3: o NDCC é capaz de encalhar na praia para desemb
     id: "artenaval-20",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 9 – Poleame, Aparelhos de Laborar e Acessórios",
     enunciado: "Com relação ao poleame e à sua nomenclatura, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Poleame surdo é o provido de roldanas que giram em torno de um perno, empregado para dar retorno aos cabos de laborar; consta de moitões, cadernais e patescas.",
@@ -154,6 +160,7 @@ IV) Verdadeira — art. 3.10.3: o NDCC é capaz de encalhar na praia para desemb
     id: "artenaval-21",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 9 – Poleame, Aparelhos de Laborar e Acessórios",
     enunciado: "A bordo do navio \"Itapuã\", o Contramestre precisa içar um peso de 400 kg utilizando uma talha dobrada, com o tirador gurnindo no cadernal fixo. Admitindo as resistências passivas em 10% do peso a manobrar para cada roldana em que o cabo labora, conforme o cálculo aproximado indicado por Maurílio M. Fonseca, no livro Arte Naval, a força a aplicar no tirador e o rendimento do aparelho serão, respectivamente:",
     alternativas: {
       A: "100 kg e 1,00",
@@ -175,6 +182,7 @@ IV) Verdadeira — art. 3.10.3: o NDCC é capaz de encalhar na praia para desemb
     id: "artenaval-22",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 9 – Poleame, Aparelhos de Laborar e Acessórios",
     tipo: "afirmativas",
     enunciado: `Durante a faina de içar uma embarcação miúda pelos turcos, o Prático Ferreira observou a distribuição de esforços no aparelho de laborar. Sobre a distribuição de esforços e as regras práticas dos aparelhos de laborar, de acordo com Maurílio M. Fonseca, no livro Arte Naval, analise as afirmativas abaixo:
 
@@ -201,6 +209,7 @@ IV) Verdadeira — art. 9.21, item 7: 12 kg em passo natural (50 m/min), 24 kg d
     id: "artenaval-23",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 9 – Poleame, Aparelhos de Laborar e Acessórios",
     enunciado: "Com relação às talhas mecânicas ou talhas patentes, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "Entre as vantagens das talhas patentes estão a grande multiplicação de potência, o atrito mínimo e o fato de manterem os pesos suspensos quando se deixa de exercer esforço no tirador; entre as desvantagens, o pequeno curso do gato, que limita muito a altura a que o objeto pode ser içado.",
@@ -222,6 +231,7 @@ IV) Verdadeira — art. 9.21, item 7: 12 kg em passo natural (50 m/min), 24 kg d
     id: "artenaval-24",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 9 – Poleame, Aparelhos de Laborar e Acessórios",
     enunciado: "O Prático Carvalho verificou, ao embarcar, que o chicote do cabo de aço de um aparelho de içar estava fixado com grampos. Sobre os acessórios do aparelho do navio, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "As prensas para cabos de aço, constituídas por duas peças iguais de ferro fundido apertadas por parafusos com porca, geralmente em número de três, são usadas em ligações temporárias e dão uma carga de ruptura de apenas 75% da do cabo.",
@@ -243,6 +253,7 @@ IV) Verdadeira — art. 9.21, item 7: 12 kg em passo natural (50 m/min), 24 kg d
     id: "artenaval-25",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 9 – Poleame, Aparelhos de Laborar e Acessórios",
     enunciado: "Com relação às dimensões, à escolha e ao modo de aparelhar o poleame, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "O poleame é medido pelo diâmetro exterior de sua roldana, que corresponde a aproximadamente 1/3 do comprimento da caixa.",

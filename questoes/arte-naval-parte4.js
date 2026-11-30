@@ -6,6 +6,7 @@ QUESTOES.push(
     id: "artenaval-38",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 11 – Aparelho de Governo, Mastreação e Aparelhos de Carga",
     enunciado: "O Prático Sacramento, ao embarcar em um navio mercante, informou-se junto ao Comandante sobre o tipo de aparelho de governo instalado a bordo e suas transmissões. Com relação ao aparelho de governo e seus componentes, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "O servomotor hidrelétrico é o equipamento mais eficiente para a movimentação do leme, podendo-se empregar um motor de cerca de metade da potência em relação ao servomotor elétrico; seu custo de instalação é maior que o dos outros tipos, mas o de manutenção é menor.",
@@ -27,6 +28,7 @@ QUESTOES.push(
     id: "artenaval-39",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 11 – Aparelho de Governo, Mastreação e Aparelhos de Carga",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, relativas às vozes de manobra para o timoneiro, de acordo com Maurílio M. Fonseca, no livro Arte Naval, e assinale a opção que apresenta a sequência correta:
 
@@ -54,6 +56,7 @@ QUESTOES.push(
     id: "artenaval-40",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 11 – Aparelho de Governo, Mastreação e Aparelhos de Carga",
     tipo: "afirmativas",
     enunciado: `O navio-tanque "Itaperuna", de arqueação bruta igual a 12.000, demandava o porto de Santos quando o Prático a bordo perguntou ao Comandante sobre os testes e os requisitos do aparelho de governo. Com relação às recomendações da Convenção SOLAS de 1974 sobre aparelho de governo, transcritas por Maurílio M. Fonseca, no livro Arte Naval, analise as afirmativas abaixo:
 
@@ -80,6 +83,7 @@ IV) Verdadeira — art. 11.10, d) itens (1) e (2): até 12 horas antes de suspen
     id: "artenaval-41",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 11 – Aparelho de Governo, Mastreação e Aparelhos de Carga",
     enunciado: "Com relação à nomenclatura da mastreação e do aparelho fixo dos navios de propulsão mecânica, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Calcês é a extremidade superior do mastaréu, que recebe a borla e a flecha do para-raios.",
@@ -101,6 +105,7 @@ IV) Verdadeira — art. 11.10, d) itens (1) e (2): até 12 horas antes de suspen
     id: "artenaval-42",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 11 – Aparelho de Governo, Mastreação e Aparelhos de Carga",
     enunciado: "O Prático Roberto, a bordo de um navio cargueiro dotado de paus de carga, observou a faina de preparação dos aparelhos de carga para a descarga no cais. Com relação aos paus de carga e seu aparelho, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "O pé do pau de carga tem um pino de aço chamado garlindéu, que emecha numa peça fixa ao mastro, ou num ponto próximo a ele, denominada cachimbo; o conjunto de dois eixos a 90° constitui uma junta universal, que permite ao pau de carga movimentar-se em qualquer direção.",
@@ -122,6 +127,7 @@ IV) Verdadeira — art. 11.10, d) itens (1) e (2): até 12 horas antes de suspen
     id: "artenaval-43",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 11 – Aparelho de Governo, Mastreação e Aparelhos de Carga",
     enunciado: "Com relação ao amante, aos guardins e ao aparelho de içar dos paus de carga, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "O cabo do aparelho de içar é de aço, de 5/8 de polegada, para as cargas usuais, e seu comprimento é tal que, com a carga arriada no porão, não deve restar nenhuma volta no tambor do guincho.",
@@ -143,6 +149,7 @@ IV) Verdadeira — art. 11.10, d) itens (1) e (2): até 12 horas antes de suspen
     id: "artenaval-44",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     enunciado: "O Prático Anselmo, a bordo de um navio de um só hélice de passo direito, de tamanho médio e formas ordinárias, encontrava-se com o navio parado, máquina parada e leme a meio, em águas tranquilas, sem vento nem correnteza, quando ordenou máquina atrás. Sobre o comportamento esperado do navio nessa situação, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "A popa tende a cair para bombordo (e a proa guina para boreste), porque a pressão lateral das pás se soma ao efeito da corrente de descarga, que incide contra a carena a boreste; para fazer o navio seguir aproximadamente em linha reta para ré, o leme deve ser posto a boreste.",
@@ -164,6 +171,7 @@ IV) Verdadeira — art. 11.10, d) itens (1) e (2): até 12 horas antes de suspen
     id: "artenaval-45",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     tipo: "afirmativas",
     enunciado: `O Prático Jorge assumiu a manobra de um navio de dois hélices e um leme, em águas limitadas. Com relação ao governo dos navios de dois hélices, de acordo com Maurílio M. Fonseca, no livro Arte Naval, analise as afirmativas abaixo:
 
@@ -190,6 +198,7 @@ IV) Verdadeira — art. 12.14: depois da inversão da marcha, a corrente de desc
     id: "artenaval-46",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     enunciado: "O Prático Castro conduzia um navio mercante de um só hélice de passo direito para atracação em um cais do porto de Paranaguá. Com relação às recomendações para a atracação e ao emprego das espias, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "Lançantes são as espias que se amarram nas extremidades do navio, as de vante orientadas para vante e as de ré dizendo para ré; devem ser amarradas em cabeços bem afastados do navio, pois têm como finalidade principal evitar o movimento do navio ao longo do cais.",
@@ -211,6 +220,7 @@ IV) Verdadeira — art. 12.14: depois da inversão da marcha, a corrente de desc
     id: "artenaval-47",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     enunciado: "O Prático Fernandes, a bordo de um navio mercante dotado de ferros sem cepo (tipo patente), foi solicitado a fundeá-lo em águas abrigadas, com profundidade local de 20 metros, para uma estadia de poucas horas à espera de berço. Com relação ao fundeadouro, ao filame e à manobra de fundear, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "A área livre de obstruções de que o navio necessita para fundear equivale a um círculo de raio igual ao filame, não se computando o comprimento do navio.",
@@ -232,6 +242,7 @@ IV) Verdadeira — art. 12.14: depois da inversão da marcha, a corrente de desc
     id: "artenaval-48",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     enunciado: "O Prático Menezes, ao planejar uma guinada de 90 graus em um canal de acesso, consultou os elementos da curva de giro constantes do painel de manobra do navio. Com relação à curva de giro e seus elementos característicos, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Diâmetro tático é a distância ganha na direção perpendicular ao rumo inicial numa guinada de 180 graus; o diâmetro final, descrito na parte final da trajetória com ângulo de leme constante, é sempre menor que o diâmetro tático.",
@@ -253,6 +264,7 @@ IV) Verdadeira — art. 12.14: depois da inversão da marcha, a corrente de desc
     id: "artenaval-49",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     enunciado: "Com relação às manobras de parar o navio, girar em águas limitadas, desatracar e demandar uma boia de amarração, em navios de um só hélice de passo direito, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "Depois de posto no telégrafo \"máquina atrás toda força\", um navio percorre ainda, em geral, de 3 a 6 comprimentos para vante; os navios dotados de motor diesel param mais rapidamente que os de turbinas.",
@@ -274,6 +286,7 @@ IV) Verdadeira — art. 12.14: depois da inversão da marcha, a corrente de desc
     id: "artenaval-50",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 12 – Manobra do Navio",
     enunciado: "A Fragata \"Independência\" foi designada para rebocar, em alto-mar, uma corveta avariada que se encontrava à deriva. Com relação ao cabo de reboque, ao dispositivo de reboque e à faina de passagem do dispositivo, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Durante o trânsito do trem de reboque, as alterações de rumo devem ser realizadas de 15 em 15 graus, e um cabo de reboque de náilon pode estender-se até 50% de seu comprimento inicial sem perda de sua capacidade de tração.",

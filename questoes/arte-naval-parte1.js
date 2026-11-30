@@ -6,6 +6,7 @@ QUESTOES.push(
     id: "artenaval-01",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     enunciado: `O Prático Almeida, ao se aproximar em sua lancha de um navio mercante fundeado para embarcar pela escada do portaló, observou atentamente o casco do navio. Com relação à nomenclatura das partes do casco, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:`,
     alternativas: {
       A: "Obras mortas são a parte do casco abaixo do plano de flutuação em plena carga, isto é, a parte que fica total ou quase totalmente imersa.",
@@ -27,6 +28,7 @@ QUESTOES.push(
     id: "artenaval-02",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     tipo: "sequencia",
     enunciado: `Associe as peças da estrutura dos cascos metálicos da coluna A com as definições da coluna B, de acordo com Maurílio M. Fonseca, no livro Arte Naval:
 
@@ -65,6 +67,7 @@ Sequência: (5) (1) (3) (-) (2) (4).`,
     id: "artenaval-03",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     enunciado: `Com relação às anteparas (bulkheads) e aos nomes que recebem conforme sua posição, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:`,
     alternativas: {
       A: "A antepara de colisão AV, ou simplesmente antepara de colisão, é a primeira antepara transversal estanque a contar de vante, destinada a limitar a entrada de água em caso de abalroamento de proa, que é o acidente mais provável.",
@@ -86,6 +89,7 @@ Sequência: (5) (1) (3) (-) (2) (4).`,
     id: "artenaval-04",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     enunciado: `O Prático Sacramento embarcou em um cargueiro e subiu ao passadiço para iniciar a manobra de entrada no porto. Com relação à divisão do casco em conveses, cobertas e plataformas, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:`,
     alternativas: {
       A: "Convés principal é o primeiro pavimento contínuo de proa a popa, contando de cima para baixo, que é descoberto no todo ou em parte; a parte de popa do convés principal chama-se tolda.",
@@ -107,6 +111,7 @@ Sequência: (5) (1) (3) (-) (2) (4).`,
     id: "artenaval-05",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     tipo: "afirmativas",
     enunciado: `Durante a manobra de um navio graneleiro, o Prático Vasconcelos conversava com o Comandante sobre a subdivisão interna do casco. Considere as afirmativas abaixo, de acordo com Maurílio M. Fonseca, no livro Arte Naval:
 
@@ -133,6 +138,7 @@ IV) Falsa — art. 1.65: o túnel do eixo DEVE ser estanque.`,
     id: "artenaval-06",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     enunciado: `O Prático Ribeiro, a bordo de um navio mercante navegando com mar grosso, observou grandes massas de água embarcadas no convés escoando por aberturas existentes na borda-falsa. De acordo com Maurílio M. Fonseca, no livro Arte Naval, essas aberturas, usualmente retangulares, podendo ter uma grade fixa ou uma portinhola que se abre livremente de dentro para fora em torno de um eixo horizontal, denominam-se:`,
     alternativas: {
       A: "Embornais.",
@@ -154,6 +160,7 @@ IV) Falsa — art. 1.65: o túnel do eixo DEVE ser estanque.`,
     id: "artenaval-07",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     enunciado: `Com relação aos acessórios do casco na carena, no costado e na borda, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:`,
     alternativas: {
       A: "Bolinas, ou quilhas de balanço, são chapas ou estruturas colocadas perpendicularmente em relação ao chapeamento, na altura da curva do bojo, no sentido longitudinal, uma em cada bordo, servindo para amortecer a amplitude dos balanços.",
@@ -175,6 +182,7 @@ IV) Falsa — art. 1.65: o túnel do eixo DEVE ser estanque.`,
     id: "artenaval-08",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 1 – Nomenclatura do Navio",
     enunciado: `O Prático Moreira, durante a manobra de fundeio de um navio mercante, acompanhou pelo rádio o trabalho do pessoal do castelo. Com relação ao aparelho de fundear e suspender e aos acessórios de amarração existentes no convés, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:`,
     alternativas: {
       A: "O molinete é constituído por um tambor vertical comandado por motor elétrico ou hidráulico, enquanto o cabrestante possui tambores de formato especial, denominados coroa de barbotim, ligados a um eixo horizontal.",
@@ -196,6 +204,7 @@ IV) Falsa — art. 1.65: o túnel do eixo DEVE ser estanque.`,
     id: "artenaval-09",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 2 – Geometria do Navio",
     enunciado: `Com relação às definições básicas da geometria do navio, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:`,
     alternativas: {
       A: "Flutuações isocarenas são aquelas em que dois planos de flutuação limitam volumes iguais de água deslocada, como ocorre quando o navio se inclina lateralmente: a parte que emergiu em um dos bordos é igual à que imergiu no outro.",
@@ -217,6 +226,7 @@ IV) Falsa — art. 1.65: o túnel do eixo DEVE ser estanque.`,
     id: "artenaval-10",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 2 – Geometria do Navio",
     tipo: "afirmativas",
     enunciado: `Ao explicar a um Praticante de Prático os conceitos de empuxo, flutuabilidade e estabilidade inicial, o Prático Fernandes fez as seguintes afirmativas, com base em Maurílio M. Fonseca, no livro Arte Naval:
 
@@ -243,6 +253,7 @@ IV) Verdadeira — art. 2.29: salvo indicação em contrário, a palavra metacen
     id: "artenaval-11",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 2 – Geometria do Navio",
     enunciado: `O Prático Castro, ao consultar as características de um navio para planejar sua atracação em um berço de comprimento limitado, verificou as diversas medidas de comprimento constantes da documentação de bordo. Com relação às dimensões lineares do navio, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:`,
     alternativas: {
       A: "Quando se diz comprimento de um navio, sem especificar como foi medido, deve-se entender o comprimento de roda a roda, pois a ele são referidos os principais cálculos da embarcação, como os de resistência longitudinal.",
@@ -264,6 +275,7 @@ IV) Verdadeira — art. 2.29: salvo indicação em contrário, a palavra metacen
     id: "artenaval-12",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 2 – Geometria do Navio",
     enunciado: `O Prático Lima, antes de conduzir um navio por um canal de pouca profundidade, verificou os calados lidos nas escalas de calado e a condição de trim do navio. Com relação a calado, escala de calado, trim e banda, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:`,
     alternativas: {
       A: "Calado médio é a média aritmética dos calados medidos sobre as perpendiculares AV e AR, e nem sempre corresponde ao calado a meia-nau, que é o medido na seção a meio comprimento entre perpendiculares.",
@@ -285,6 +297,7 @@ IV) Verdadeira — art. 2.29: salvo indicação em contrário, a palavra metacen
     id: "artenaval-13",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 2 – Geometria do Navio",
     enunciado: `Com relação a deslocamento, expoente de carga e arqueação, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:`,
     alternativas: {
       A: "Deslocamento padrão é o deslocamento do navio completo, com toda a tripulação, armamento, munição, sobressalentes, provisões e água potável, mas sem nenhum combustível ou água de alimentação de reserva; é utilizado unicamente para a comparação dos navios de guerra quanto ao valor militar.",
@@ -306,6 +319,7 @@ IV) Verdadeira — art. 2.29: salvo indicação em contrário, a palavra metacen
     id: "artenaval-14",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 2 – Geometria do Navio",
     enunciado: `O Prático Souza vai conduzir um navio mercante, que se encontra com deslocamento de 2.500 toneladas e calado médio de 6,00 metros na água salgada, até um terminal fluvial situado em água doce (densidade média 1,010). Sabendo que o número de toneladas por centímetro de imersão do navio é 8, e utilizando o método apresentado por Maurílio M. Fonseca, no livro Arte Naval, o calado médio do navio na água doce será de:`,
     alternativas: {
       A: "5,95 m",

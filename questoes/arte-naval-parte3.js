@@ -6,6 +6,7 @@ QUESTOES.push(
     id: "artenaval-26",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 8 – Trabalhos do Marinheiro",
     enunciado: "O Prático Tavares, ao supervisionar a passagem de uma espia com alça provisória feita por lais de guia, lembrou à guarnição que nenhum nó, volta ou costura é tão resistente quanto o próprio cabo. De acordo com o quadro da Columbian Rope Company reproduzido por Maurílio M. Fonseca, no livro Arte Naval, a resistência aproximada de um lais de guia, em percentagem da resistência do próprio cabo (novo), é de:",
     alternativas: {
       A: "100%",
@@ -27,6 +28,7 @@ QUESTOES.push(
     id: "artenaval-27",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 8 – Trabalhos do Marinheiro",
     tipo: "sequencia",
     enunciado: `Associe os nós e voltas da coluna A com as características e aplicações da coluna B, de acordo com Maurílio M. Fonseca, no livro Arte Naval:
 
@@ -64,6 +66,7 @@ COLUNA B
     id: "artenaval-28",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 8 – Trabalhos do Marinheiro",
     enunciado: "O Prático Meireles, a bordo do navio mercante “Itaperuna”, acompanhou a faina de amarração no cais, na qual as espias foram rondadas pelo cabrestante e depois transferidas para os cabeços. Com relação a essas manobras com cabos, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "Ao dar volta a uma espia em dois cabeços, com voltas falidas, se a espia é de cabo de aço abotoa-se sempre; se é de fibra, remata-se com um cote em um dos cabeços ou abotoam-se as duas voltas mais altas.",
@@ -85,6 +88,7 @@ COLUNA B
     id: "artenaval-29",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 8 – Trabalhos do Marinheiro",
     tipo: "afirmativas",
     enunciado: `O Contramestre do navio “Guaporé” recebeu ordem de emendar dois cabos de fibra para uso em um aparelho de laborar e ficou em dúvida sobre o tipo de costura a empregar. Com relação às costuras em cabos de fibra, de acordo com Maurílio M. Fonseca, no livro Arte Naval, analise as afirmativas abaixo:
 
@@ -111,6 +115,7 @@ IV) Falsa — art. 8.81: na costura de laborar os chicotes são descochados em c
     id: "artenaval-30",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 8 – Trabalhos do Marinheiro",
     enunciado: "O Prático Sampaio, embarcado no navio “Aratu”, acompanhou a preparação de uma lingada de 2.000 quilogramas a ser içada por um estropo de duas pernadas. Ao observar que, por as pernadas terem de ficar bem justas sobre a carga, o ângulo delas com a horizontal seria de apenas 30°, o Prático alertou o Contramestre para o aumento do esforço no cabo. De acordo com Maurílio M. Fonseca, no livro Arte Naval, o esforço exercido sobre cada pernada do estropo, nessa condição, é de aproximadamente:",
     alternativas: {
       A: "1.000 kg",
@@ -132,6 +137,7 @@ IV) Falsa — art. 8.81: na costura de laborar os chicotes são descochados em c
     id: "artenaval-31",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 8 – Trabalhos do Marinheiro",
     enunciado: "Com relação aos trabalhos feitos para proteger uma costura ou um cabo que deve ficar exposto ao tempo (engaiar, percintar, trincafiar, forrar e encapar), de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Engaiar consiste em cobrir o cabo com voltas redondas de merlim, bem ajustadas e rondadas, empregando-se para isso o macete de forrar.",
@@ -153,6 +159,7 @@ IV) Falsa — art. 8.81: na costura de laborar os chicotes são descochados em c
     id: "artenaval-32",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 10 – Aparelho de Fundear e Suspender",
     enunciado: "Durante uma inspeção a bordo de um veleiro de treinamento, o Prático Barbosa examinou uma âncora tipo Almirantado estivada na raposa. De acordo com a nomenclatura das âncoras apresentada por Maurílio M. Fonseca, no livro Arte Naval, a parte ligeiramente engrossada da haste, onde é enfiado o cepo, denomina-se:",
     alternativas: {
       A: "Cruz",
@@ -174,6 +181,7 @@ IV) Falsa — art. 8.81: na costura de laborar os chicotes são descochados em c
     id: "artenaval-33",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 10 – Aparelho de Fundear e Suspender",
     enunciado: "Com relação aos tipos de âncoras empregadas a bordo dos navios, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "A âncora tipo Almirantado possui cepo disposto perpendicularmente aos braços, com peso de cerca de 1/4 do peso da âncora, e apresenta maior poder de unhar que a âncora tipo patente.",
@@ -195,6 +203,7 @@ IV) Falsa — art. 8.81: na costura de laborar os chicotes são descochados em c
     id: "artenaval-34",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 10 – Aparelho de Fundear e Suspender",
     enunciado: "Ao fundear o navio mercante “Corumbá” na barra, o Prático Andrade ordenou que fossem largados três quartéis de amarra e pediu ao Mestre a confirmação do filame em metros. De acordo com Maurílio M. Fonseca, no livro Arte Naval, o comprimento padrão dos quartéis comuns da amarra, adotado no Brasil e nos Estados Unidos, é de:",
     alternativas: {
       A: "5 braças (cerca de 9,15 metros)",
@@ -216,6 +225,7 @@ IV) Falsa — art. 8.81: na costura de laborar os chicotes são descochados em c
     id: "artenaval-35",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 10 – Aparelho de Fundear e Suspender",
     tipo: "afirmativas",
     enunciado: `Com relação aos acessórios da amarra e ao aparelho de fundear e suspender, de acordo com Maurílio M. Fonseca, no livro Arte Naval, analise as afirmativas abaixo:
 
@@ -242,6 +252,7 @@ IV) Falsa — art. 10.26b: a braga deve ser MAIS FORTE que a manilha de ligaçã
     id: "artenaval-36",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 10 – Aparelho de Fundear e Suspender",
     enunciado: "O Prático Lacerda, ao embarcar em um navio de guerra para conduzi-lo ao fundeadouro, foi informado pelo Oficial de Manobra sobre as características da máquina de suspender. Com relação às máquinas de suspender, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção correta:",
     alternativas: {
       A: "Chama-se molinete a máquina de suspender cuja coroa de Barbotin gira em eixo vertical, sendo esse o tipo geralmente adotado nos navios de guerra.",
@@ -263,6 +274,7 @@ IV) Falsa — art. 10.26b: a braga deve ser MAIS FORTE que a manilha de ligaçã
     id: "artenaval-37",
     prova: "Arte Naval",
     tema: "Arte Naval",
+    capitulo: "Cap. 10 – Aparelho de Fundear e Suspender",
     enunciado: "O Prático Queiroz, no passadiço do navio “Tocantins”, acompanhava a manobra de suspender pelas vozes de informação transmitidas pela proa. Com relação às vozes de manobra do aparelho de fundear e suspender, de acordo com Maurílio M. Fonseca, no livro Arte Naval, assinale a opção INCORRETA:",
     alternativas: {
       A: "“Amarra a pique!” informa que a direção da amarra é perpendicular à superfície das águas.",
