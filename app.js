@@ -13,7 +13,8 @@ const letras = (q) => Object.keys(q.alternativas);
 // Estado do simulado em andamento e escolhas da tela de configuração
 let estado = null;
 // provas: lista de provas/matérias escolhidas; vazia = todas
-const config = { provas: [], qtd: 10, modo: "porPergunta" };
+// capitulos: "prova|capítulo" marcados; nenhum marcado numa matéria = todos os capítulos dela
+const config = { provas: [], capitulos: [], qtd: 10, modo: "porPergunta" };
 
 // ---------- Utilitários de DOM ----------
 
@@ -672,10 +673,24 @@ function telaNovo() {
   config.provas = provas.filter((p) => config.provas.includes(p));
   if (config.provas.length === provas.length) config.provas = [];
   const todas = config.provas.length === 0;
-  const disponiveis = todas ? QUESTOES : QUESTOES.filter((q) => config.provas.includes(q.prova));
-  const selecao = todas ? MISTA : config.provas.join(" + "); // gravado no histórico
+  // Capítulos: só para matérias selecionadas que têm a coluna capitulo preenchida
+  const capitulosDe = (p) => [...new Set(QUESTOES.filter((q) => q.prova === p && q.capitulo).map((q) => q.capitulo))]
+    .sort((a, b) => a.localeCompare(b, "pt-BR", { numeric: true }));
+  const chaveCap = (p, c) => `${p}|${c}`;
+  const comCapitulos = config.provas.filter((p) => capitulosDe(p).length > 0);
+  config.capitulos = config.capitulos.filter((k) => comCapitulos.some((p) => k.startsWith(p + "|")));
+  const capsMarcados = (p) => capitulosDe(p).filter((c) => config.capitulos.includes(chaveCap(p, c)));
+  const disponiveis = todas ? QUESTOES : QUESTOES.filter((q) => config.provas.includes(q.prova)
+    && (capsMarcados(q.prova).length === 0 || capsMarcados(q.prova).includes(q.capitulo)));
+  const rotuloCap = (c) => c.split(" – ")[0]; // "Cap. 3 – Passage Planning" -> "Cap. 3"
+  const comCaps = (p) => capsMarcados(p).length ? `${p} (${capsMarcados(p).map(rotuloCap).join(", ")})` : p;
+  const selecao = todas ? MISTA : config.provas.map(comCaps).join(" + "); // gravado no histórico
   const alternar = (p) => {
     config.provas = config.provas.includes(p) ? config.provas.filter((x) => x !== p) : [...config.provas, p];
+    redesenhar();
+  };
+  const alternarCap = (k) => {
+    config.capitulos = config.capitulos.includes(k) ? config.capitulos.filter((x) => x !== k) : [...config.capitulos, k];
     redesenhar();
   };
   const total = disponiveis.length;
@@ -691,6 +706,16 @@ function telaNovo() {
   };
   const grupo = (titulo, chips) => chips.length > 0 && el("div", { class: "grupo-prova" },
     el("span", { class: "grupo-titulo" }, titulo), el("div", { class: "chips" }, chips));
+  const chipCapitulo = (p, c) => {
+    const k = chaveCap(p, c), ativo = config.capitulos.includes(k);
+    return el("button", { class: "chip chip-multi" + (ativo ? " ativo" : ""), "aria-pressed": String(ativo), onclick: () => alternarCap(k) },
+      el("span", { class: "chip-marca", "aria-hidden": "true" }, ativo ? "✓" : "+"), c,
+      el("span", { class: "chip-n" }, QUESTOES.filter((q) => q.prova === p && q.capitulo === c).length));
+  };
+  const campoCapitulos = comCapitulos.length > 0 && el("div", { class: "field" },
+    el("div", { class: "label" }, "Capítulos", el("span", { class: "label-dica" }, "opcional · pode marcar mais de um")),
+    el("div", { class: "grupos-prova" }, comCapitulos.map((p) => grupo(p, capitulosDe(p).map((c) => chipCapitulo(p, c))))),
+    el("div", { class: "hint" }, "Sem capítulo marcado, entram todos os capítulos da matéria."));
 
   const inputQtd = el("input", {
     type: "number", id: "qtd", min: 1, max: total, value: qtd, inputmode: "numeric",
@@ -726,7 +751,8 @@ function telaNovo() {
           grupo("Matérias", provas.filter((p) => !ehProva(p)).map(chipProva))),
         el("div", { class: "hint" },
           todas ? "Sorteia questões de todas as provas e matérias. Para combinar só algumas, marque as provas e matérias que quiser."
-            : `${config.provas.length === 1 ? "Selecionada" : "Selecionadas"}: ${config.provas.join(", ")} · ${total} ${total === 1 ? "questão disponível" : "questões disponíveis"}.`)),
+            : `${config.provas.length === 1 ? "Selecionada" : "Selecionadas"}: ${config.provas.map(comCaps).join(", ")} · ${total} ${total === 1 ? "questão disponível" : "questões disponíveis"}.`)),
+      campoCapitulos,
       el("div", { class: "field" },
         el("label", { for: "qtd" }, "Número de questões"),
         el("div", { class: "linha-qtd" }, inputQtd, el("div", { class: "chips" }, atalhosQtd)),
@@ -917,7 +943,7 @@ function telaQuestao() {
           el("div", { class: "q-titulo" },
             el("span", {}, el("strong", {}, `Questão ${atual + 1}`), ` de ${questoes.length}`),
             el("span", { class: "tema" }, q.tema || ""),
-            q.prova && el("span", { class: "prova" }, q.prova)),
+            q.prova && el("span", { class: "prova" }, q.capitulo ? `${q.prova} · ${q.capitulo}` : q.prova)),
           el("button", {
             class: "mini marcar" + (marcadas[q.id] ? " ativa" : ""), "aria-pressed": String(!!marcadas[q.id]),
             title: "Marcar para rever depois (M)", onclick: () => alternarMarcada(q),

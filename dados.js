@@ -37,7 +37,7 @@ const auth = {
 
 async function carregarQuestoes() {
   const linhas = ouErro(await db.from("questoes")
-    .select("id, prova, tema, tipo, enunciado, alternativas, correta, explicacoes, comentario, revisar")
+    .select("id, prova, tema, capitulo, tipo, enunciado, alternativas, correta, explicacoes, comentario, revisar")
     .order("id"));
   // Remove os campos nulos para manter o mesmo formato dos arquivos questoes/*.js
   return linhas.map((l) => Object.fromEntries(Object.entries(l).filter(([, v]) => v != null)));
