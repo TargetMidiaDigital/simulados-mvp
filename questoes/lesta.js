@@ -8,6 +8,7 @@ QUESTOES.push(
     id: "lesta-01",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "De acordo com a Lei nº 9.537/1997 (LESTA), que dispõe sobre a segurança do tráfego aquaviário em águas sob jurisdição nacional, assinale a opção correta quanto ao âmbito de aplicação da Lei (art. 1º):",
     alternativas: {
       A: "As embarcações brasileiras, inclusive as de guerra, continuam sujeitas à LESTA quando fora das águas sob jurisdição nacional.",
@@ -29,6 +30,7 @@ QUESTOES.push(
     id: "lesta-02",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     tipo: "sequencia",
     enunciado: `Associe os conceitos da coluna da esquerda, definidos no art. 2º da Lei nº 9.537/1997 (LESTA), às definições da coluna da direita e assinale a opção que apresenta a sequência correta, de cima para baixo:
 
@@ -60,6 +62,7 @@ A diferença entre Amador e Aquaviário está no caráter da operação: não-pr
     id: "lesta-03",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "Nos termos das definições do art. 2º da Lei nº 9.537/1997 (LESTA), assinale a opção correta:",
     alternativas: {
       A: "Embarcação é qualquer construção suscetível de se locomover na água exclusivamente por meios próprios, transportando pessoas ou cargas, excluídas as plataformas flutuantes.",
@@ -81,6 +84,7 @@ A diferença entre Amador e Aquaviário está no caráter da operação: não-pr
     id: "lesta-04",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "Durante a estadia de um navio no porto, o Comandante foi informado de que agentes da Capitania dos Portos realizariam uma fiscalização a bordo. De acordo com o art. 2º da Lei nº 9.537/1997 (LESTA), assinale a opção que define corretamente Inspeção Naval:",
     alternativas: {
       A: "Atividade de cunho administrativo, que consiste na fiscalização do cumprimento da Lei, das normas e regulamentos dela decorrentes e dos atos e resoluções internacionais ratificados pelo Brasil, no que se refere exclusivamente à salvaguarda da vida humana e à segurança da navegação, no mar aberto e em hidrovias interiores, e à prevenção da poluição ambiental por parte de embarcações, plataformas fixas ou suas instalações de apoio.",
@@ -102,6 +106,7 @@ A diferença entre Amador e Aquaviário está no caráter da operação: não-pr
     id: "lesta-05",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "Com base nas definições do art. 2º da Lei nº 9.537/1997 (LESTA), assinale a opção INCORRETA:",
     alternativas: {
       A: "Lotação é a quantidade máxima de pessoas autorizadas a embarcar.",
@@ -123,6 +128,7 @@ A diferença entre Amador e Aquaviário está no caráter da operação: não-pr
     id: "lesta-06",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas às definições do art. 2º da Lei nº 9.537/1997 (LESTA):
 
@@ -149,6 +155,7 @@ IV) Verdadeira — art. 2º, inciso XX: “Tripulante - aquaviário ou amador qu
     id: "lesta-07",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "De acordo com o art. 3º da Lei nº 9.537/1997 (LESTA), cabe à autoridade marítima promover a implementação e a execução da Lei. Sobre esse dispositivo, assinale a opção correta:",
     alternativas: {
       A: "O propósito da Lei restringe-se à salvaguarda da vida humana e à segurança da navegação no mar aberto, não alcançando as hidrovias interiores.",
@@ -170,6 +177,7 @@ IV) Verdadeira — art. 2º, inciso XX: “Tripulante - aquaviário ou amador qu
     id: "lesta-08",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "Nos termos do art. 4º, inciso I, da Lei nº 9.537/1997 (LESTA), é atribuição da autoridade marítima elaborar normas para diversas matérias. Assinale a opção INCORRETA:",
     alternativas: {
       A: "Habilitação e cadastro dos aquaviários e amadores.",
@@ -191,6 +199,7 @@ IV) Verdadeira — art. 2º, inciso XX: “Tripulante - aquaviário ou amador qu
     id: "lesta-09",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas às atribuições da autoridade marítima previstas no art. 4º da Lei nº 9.537/1997 (LESTA):
 
@@ -217,6 +226,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-10",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "Uma lancha de transporte de passageiros foi flagrada trafegando sem a proteção obrigatória no motor e no eixo, tratando-se de reincidência do mesmo infrator. De acordo com o art. 4º-A da Lei nº 9.537/1997 (LESTA), acrescido pela Lei nº 11.970/2009, assinale a opção correta:",
     alternativas: {
       A: "O infrator está sujeito apenas às medidas administrativas do art. 16, não lhe sendo aplicáveis as penalidades do art. 25 da Lei.",
@@ -238,6 +248,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-11",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "De acordo com o art. 5º da Lei nº 9.537/1997 (LESTA), a embarcação estrangeira, submetida à inspeção naval, que apresente irregularidades na documentação ou condições operacionais precárias, representando ameaça de danos ao meio ambiente, à tripulação, a terceiros ou à segurança do tráfego aquaviário, pode ser ordenada a adotar determinadas providências. Assinale a opção INCORRETA:",
     alternativas: {
       A: "Não entrar no porto.",
@@ -259,6 +270,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-12",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. I – Disposições Gerais",
     enunciado: "Nos termos dos arts. 6º e 31 da Lei nº 9.537/1997 (LESTA), a respeito da fiscalização do tráfego de embarcações nas áreas adjacentes às praias, assinale a opção correta:",
     alternativas: {
       A: "A autoridade marítima poderá delegar aos Estados a fiscalização do tráfego de embarcações que ponham em risco a integridade física de qualquer pessoa nas áreas adjacentes às praias.",
@@ -280,6 +292,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-13",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. II – Do Pessoal",
     enunciado: "Durante a viagem, o Comandante de um navio mercante brasileiro observou que uma boia luminosa do canal de acesso estava apagada e fora de posição, e presenciou outra embarcação cometendo infração às normas de tráfego. De acordo com o art. 8º da Lei nº 9.537/1997 (LESTA), assinale a opção correta:",
     alternativas: {
       A: "Compete ao Comandante comunicar à autoridade marítima qualquer alteração dos sinais náuticos de auxílio à navegação e qualquer obstáculo ou estorvo à navegação que encontrar, bem como infração da Lei cometida por outra embarcação; o descumprimento dessas disposições o sujeita às penalidades de multa ou suspensão do certificado de habilitação, que podem ser cumulativas.",
@@ -301,6 +314,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-14",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. II – Do Pessoal",
     enunciado: "Com relação à autoridade do Comandante, de acordo com os arts. 9º, 10 e 11 da Lei nº 9.537/1997 (LESTA), assinale a opção INCORRETA:",
     alternativas: {
       A: "Todas as pessoas a bordo estão sujeitas à autoridade do Comandante.",
@@ -322,6 +336,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-15",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. III – Do Serviço de Praticagem",
     enunciado: "De acordo com o Capítulo III (Do Serviço de Praticagem) da Lei nº 9.537/1997 (LESTA), assinale a opção correta quanto ao conceito e à execução do serviço de praticagem:",
     alternativas: {
       A: "O serviço de praticagem consiste no conjunto de atividades profissionais de condução da embarcação, em substituição ao Comandante, requeridas por força de peculiaridades locais.",
@@ -343,6 +358,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-16",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. III – Do Serviço de Praticagem",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, de acordo com o art. 13 da Lei nº 9.537/1997 (LESTA), e assinale a opção correta:
 
@@ -370,6 +386,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-17",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. III – Do Serviço de Praticagem",
     enunciado: "Em determinada zona de praticagem, a quantidade de práticos habilitados mostrou-se insuficiente para atender à demanda, comprometendo a disponibilidade do serviço. De acordo com o art. 14 da Lei nº 9.537/1997 (LESTA), assinale a opção correta:",
     alternativas: {
       A: "O serviço de praticagem, considerado atividade acessória, deve estar disponível nas zonas de praticagem apenas durante o período diurno.",
@@ -391,6 +408,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-18",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. III – Do Serviço de Praticagem",
     enunciado: "O Prático João, devidamente habilitado e escalado, recusou-se, sem justificativa, a prestar o serviço de praticagem a um navio que demandava o porto. De acordo com o art. 15 da Lei nº 9.537/1997 (LESTA), assinale a opção correta quanto à consequência prevista:",
     alternativas: {
       A: "O prático está sujeito apenas à pena de multa, cujo valor é fixado anualmente pelo Poder Executivo.",
@@ -412,6 +430,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-19",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. IV – Das Medidas Administrativas",
     enunciado: "De acordo com o art. 16 da Lei nº 9.537/1997 (LESTA), a autoridade marítima pode adotar medidas administrativas. Assinale a opção INCORRETA:",
     alternativas: {
       A: "Apreensão do certificado de habilitação.",
@@ -433,6 +452,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-20",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. IV – Das Medidas Administrativas",
     enunciado: "Uma embarcação foi apreendida pela autoridade marítima em razão de irregularidades. De acordo com os arts. 17 e 18 da Lei nº 9.537/1997 (LESTA), assinale a opção correta:",
     alternativas: {
       A: "A embarcação apreendida deve permanecer no local da apreensão, sob guarda exclusiva de agentes da autoridade marítima.",
@@ -454,6 +474,7 @@ IV) Verdadeira — art. 4º, inciso VIII: “definir áreas marítimas e interio
     id: "lesta-21",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. IV – Das Medidas Administrativas",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas às medidas administrativas previstas no Capítulo IV da Lei nº 9.537/1997 (LESTA):
 
@@ -480,6 +501,7 @@ IV) Verdadeira — art. 16, § 2º: “As medidas administrativas serão suspens
     id: "lesta-22",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. V – Das Penalidades",
     enunciado: "Foi lavrado Auto de Infração contra o Comandante de uma embarcação, por infração à Lei nº 9.537/1997 (LESTA). De acordo com os arts. 22 a 24 da Lei, assinale a opção correta quanto ao procedimento administrativo para aplicação das penalidades:",
     alternativas: {
       A: "O infrator disporá de quinze dias úteis, contados da data de recebimento do Auto, para apresentar sua defesa; a autoridade competente disporá de trinta dias para proferir decisão fundamentada; e da decisão caberá recurso, sem efeito suspensivo, no prazo de cinco dias úteis, contado da data da respectiva notificação.",
@@ -501,6 +523,7 @@ IV) Verdadeira — art. 16, § 2º: “As medidas administrativas serão suspens
     id: "lesta-23",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. V – Das Penalidades",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas às penalidades previstas nos arts. 25 a 30 da Lei nº 9.537/1997 (LESTA):
 
@@ -528,6 +551,7 @@ Lembrete: as quatro penalidades do art. 25 são multa, suspensão do certificado
     id: "lesta-24",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. V – Das Penalidades",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, de acordo com os arts. 32 a 35 da Lei nº 9.537/1997 (LESTA), e assinale a opção correta:
 
@@ -555,6 +579,7 @@ Lembrete: as quatro penalidades do art. 25 são multa, suspensão do certificado
     id: "lesta-25",
     prova: "LESTA",
     tema: "Legislação e Normas",
+    capitulo: "Cap. VI – Disposições Finais e Transitórias",
     enunciado: "De acordo com o Capítulo VI (Disposições Finais e Transitórias) da Lei nº 9.537/1997 (LESTA), assinale a opção correta:",
     alternativas: {
       A: "A autoridade marítima é exercida pelo Tribunal Marítimo.",
