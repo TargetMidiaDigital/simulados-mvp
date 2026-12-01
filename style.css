@@ -988,3 +988,14 @@ button.com-ico .ico { width: 18px; height: 18px; }
   .linha-simulado .contagem { grid-column: 2; grid-row: 2; }
   .linha-simulado .nota-selo { grid-column: 3; grid-row: 2; justify-self: end; }
 }
+
+/* ---------- Prova para imprimir (PDF) ---------- */
+
+.card .topo-hint { margin: 0 0 16px; }
+.prova-gerada {
+  display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline;
+  padding: 12px 14px; margin-bottom: 12px;
+  border: 1px solid var(--border); border-radius: 10px;
+}
+.prova-gerada span { color: var(--muted); font-size: 0.88rem; }
+.botoes-impressao { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }

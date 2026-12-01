@@ -500,6 +500,8 @@ Object.assign(ICONES, {
   play: "M7 5l12 7-12 7z",
   grafico: "M4 19h16M7 15l4-5 3 3 5-7",
   calendario: "M5 6h14v14H5zM5 10h14M9 4v4M15 4v4",
+  pdf: "M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6",
+  gabarito: "M5 12l4 4 10-10",
 });
 
 const nomeDoUsuario = () => usuario.email.split("@")[0].replace(/[._-]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
@@ -664,6 +666,174 @@ function grafico(serie) {
     ].filter(Boolean)));
 }
 
+// ---------- Prova para imprimir (PDF) ----------
+// A prova é montada no formato das provas da DPC (questão numerada, enunciado,
+// itens recuados e opções "(a)" a "(e)") e o gabarito sai em um documento
+// separado. Cada documento abre em uma janela própria e chama a impressão do
+// navegador, onde se escolhe "Salvar como PDF".
+
+let provaImpressa = null; // { questoes, selecao, criada } — a última prova sorteada para imprimir
+
+const escHtml = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const doisDigitos = (n) => String(n).padStart(2, "0");
+
+const CSS_IMPRESSAO = `
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #d9d9d9; color: #000; font: 10.5pt/1.55 Arial, Helvetica, sans-serif; }
+  .barra-acoes { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+    padding: 10px 16px; background: #1f2937; color: #fff; font: 13px system-ui, sans-serif; }
+  .barra-acoes button { font: 600 14px system-ui, sans-serif; padding: 8px 16px; border: 0; border-radius: 8px;
+    background: #2563eb; color: #fff; cursor: pointer; }
+  .barra-acoes button.voltar { background: transparent; border: 1px solid #6b7280; }
+  .barra-acoes button.voltar:hover { background: #374151; }
+  .folha-tela { max-width: 210mm; margin: 16px auto; padding: 10mm 15mm 15mm; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.25); }
+  .cab-tela { display: flex; align-items: center; gap: 10px; margin-bottom: 6mm; }
+  .cab-tela .linha { flex: 1; height: 5px; background: #8c8c8c; }
+  .cab-tela span:not(.linha) { font-weight: 700; font-style: italic; font-size: 12.5pt; white-space: nowrap; }
+  .identificacao { border: 1px solid #000; padding: 3mm 4mm; margin: 0 0 6mm; break-inside: avoid; }
+  .identificacao h1 { font-size: 13pt; margin: 0 0 2mm; text-align: center; letter-spacing: .02em; }
+  .identificacao p { margin: 1mm 0; }
+  .identificacao .preencher { display: flex; gap: 8mm; margin-top: 3mm; }
+  .identificacao .preencher span { flex: 1; border-bottom: 1px solid #000; padding-bottom: 1mm; }
+  .identificacao .preencher span.curto { flex: 0 0 45mm; }
+  .instrucoes { margin: 2mm 0 0; padding-left: 5mm; font-size: 9.5pt; }
+  .q { margin: 0 0 6mm; break-inside: avoid; page-break-inside: avoid; }
+  .q .num { font-weight: 700; margin-bottom: 1mm; break-after: avoid; }
+  .enun p { margin: 0 0 1.5mm; text-align: justify; }
+  .enun .item { display: flex; gap: 3mm; margin: 0 0 1.5mm 6mm; text-align: justify; }
+  .mk { flex: 0 0 auto; min-width: 7mm; }
+  ol.alts { list-style: none; margin: 2mm 0 0; padding: 0 0 0 6mm; }
+  ol.alts li { display: flex; gap: 2mm; margin: 0 0 1.5mm; text-align: justify; }
+  h2.secao { font-size: 12pt; text-align: center; margin: 0 0 4mm; letter-spacing: .02em; break-after: avoid; }
+  .folha { break-before: page; page-break-before: always; }
+  .grade { columns: 3; column-gap: 8mm; font-size: 10pt; }
+  .grade div { break-inside: avoid; padding: 1.2mm 0; border-bottom: 1px dotted #999; }
+  .grade b { display: inline-block; width: 9mm; }
+  .bolha { display: inline-block; width: 6mm; text-align: center; }
+  .grade-gabarito { columns: 5; column-gap: 6mm; font-size: 10.5pt; margin-bottom: 8mm; }
+  .grade-gabarito div { break-inside: avoid; padding: 1mm 0; border-bottom: 1px dotted #999; }
+  .grade-gabarito b { display: inline-block; width: 9mm; }
+  .coment { margin: 0 0 5mm; break-inside: avoid; page-break-inside: avoid; }
+  .coment .topo { font-weight: 700; }
+  .coment .origem { font-size: 9pt; color: #444; margin: .5mm 0 1mm; }
+  .coment .certa { margin: 0 0 1mm; text-align: justify; }
+  .coment .expl { margin: 0; text-align: justify; white-space: pre-line; }
+  @media print {
+    body { background: #fff; }
+    .barra-acoes, .cab-tela { display: none; }
+    .folha-tela { margin: 0; max-width: none; padding: 0; box-shadow: none; }
+  }
+`;
+
+// Margens da página impressa: cabeçalho entre duas barras cinzas, rodapé com barra,
+// número da página em um oval e a identificação da prova — como nas provas da DPC.
+function cssDaPagina(cabecalho, rodape) {
+  const texto = (t) => `"${String(t).replace(/["\\]/g, "\\$&")}"`;
+  const barra = "content: ''; background: linear-gradient(#8c8c8c, #8c8c8c) center / 100% 5px no-repeat;";
+  return `@page { size: A4; margin: 18mm 15mm 18mm;
+    @top-left { ${barra} }
+    @top-center { content: ${texto(cabecalho)}; font: italic 700 12pt Arial, Helvetica, sans-serif; width: ${Math.max(40, String(cabecalho).length * 2.6)}mm; white-space: nowrap; }
+    @top-right { ${barra} }
+    @bottom-left { ${barra} }
+    @bottom-center { content: counter(page); font: 700 9.5pt Arial, Helvetica, sans-serif; width: 13mm; height: 7mm;
+      border: 1.2px solid #555; border-radius: 50%; text-align: center; vertical-align: middle; margin: auto 3mm; }
+    @bottom-right { content: ${texto(rodape)}; font: 9pt Arial, Helvetica, sans-serif; white-space: nowrap; vertical-align: bottom; padding-bottom: 5.5mm; }
+  }`;
+}
+
+// Abre o documento em uma janela nova e chama a impressão (destino: "Salvar como PDF").
+// O cabeçalho e o rodapé de cada página ficam nas margens (@page); na tela aparece só
+// o cabeçalho no topo da folha.
+function abrirImpressao(titulo, cabecalho, rodape, corpo) {
+  const janela = window.open("", "_blank");
+  if (!janela) {
+    alert("O navegador bloqueou a nova janela. Permita pop-ups para este site e tente de novo.");
+    return;
+  }
+  janela.document.open();
+  janela.document.write(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>${escHtml(titulo)}</title>
+<style>${CSS_IMPRESSAO}${cssDaPagina(cabecalho, rodape)}</style></head><body>
+<div class="barra-acoes"><button type="button" class="voltar" onclick="voltar()">← Voltar</button>
+<button type="button" onclick="print()">Salvar em PDF / imprimir</button>
+<span>Na janela de impressão, escolha “Salvar como PDF” como destino.</span></div>
+<div class="folha-tela"><div class="cab-tela"><span class="linha"></span><span>${escHtml(cabecalho)}</span><span class="linha"></span></div>
+${corpo}</div>
+<script>
+// Volta para a aba do simulado: fecha esta janela (aberta pelo app) e devolve o foco a quem a abriu
+function voltar() {
+  if (window.opener && !window.opener.closed) window.opener.focus();
+  window.close();
+  if (!window.closed) history.length > 1 ? history.back() : alert("Feche esta aba para voltar ao simulado.");
+}
+addEventListener("load", () => setTimeout(() => print(), 300));
+<\/script>
+</body></html>`);
+  janela.document.close();
+}
+
+// Enunciado em parágrafos; itens "I)", "( )", "1)", "-" ficam recuados como na prova
+function enunciadoImpresso(texto) {
+  return String(texto).split(/\n+/).map((l) => l.trim()).filter(Boolean).map((linha) => {
+    const item = linha.match(RE_ITEM);
+    return item
+      ? `<div class="item"><span class="mk">${escHtml(item[1])}</span><span>${escHtml(linha.slice(item[0].length))}</span></div>`
+      : `<p>${escHtml(linha)}</p>`;
+  }).join("");
+}
+
+function dadosDaProvaImpressa() {
+  const { questoes, selecao, criada } = provaImpressa;
+  const data = criada.toLocaleDateString("pt-BR");
+  const hora = criada.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  const arquivo = `${data.replace(/\//g, "-")} ${hora.replace(":", "h")}`; // vira o nome sugerido do PDF
+  const conteudo = nomeProva(selecao);
+  return { questoes, data, hora, arquivo, conteudo, rodape: `Simulado PSCPP – ${data} ${hora}` };
+}
+
+function imprimirProva() {
+  const { questoes, data, arquivo, conteudo, rodape } = dadosDaProvaImpressa();
+  const identificacao = `<div class="identificacao">
+    <h1>SIMULADO PSCPP – PROVA OBJETIVA</h1>
+    <p><b>Conteúdo:</b> ${escHtml(conteudo)}</p>
+    <p><b>Número de questões:</b> ${questoes.length} · <b>Gerada em:</b> ${escHtml(data)}</p>
+    <div class="preencher"><span>Nome:</span><span class="curto">Data:</span></div>
+    <ul class="instrucoes">
+      <li>Cada questão tem uma única opção correta. Marque suas respostas na folha de respostas, na última página.</li>
+      <li>O gabarito desta prova está em um arquivo separado.</li>
+    </ul></div>`;
+  const questoesHtml = questoes.map((q, i) => `<section class="q">
+    <div class="num">${i + 1}</div>
+    <div class="enun">${enunciadoImpresso(q.enunciado)}</div>
+    <ol class="alts">${letras(q).map((l) => `<li><span class="mk">(${l.toLowerCase()})</span><span>${escHtml(q.alternativas[l])}</span></li>`).join("")}</ol>
+  </section>`).join("");
+  const folha = `<div class="folha"><h2 class="secao">FOLHA DE RESPOSTAS</h2>
+    <div class="grade">${questoes.map((q, i) => `<div><b>${doisDigitos(i + 1)}</b>${letras(q).map((l) => `<span class="bolha">(${l.toLowerCase()})</span>`).join("")}</div>`).join("")}</div></div>`;
+  abrirImpressao(`Simulado PSCPP - Prova - ${arquivo}`, "Simulado PSCPP", rodape, identificacao + questoesHtml + folha);
+}
+
+function imprimirGabarito() {
+  const { questoes, data, arquivo, conteudo, rodape } = dadosDaProvaImpressa();
+  const topo = `<div class="identificacao">
+    <h1>GABARITO – SIMULADO PSCPP</h1>
+    <p><b>Conteúdo:</b> ${escHtml(conteudo)}</p>
+    <p><b>Número de questões:</b> ${questoes.length} · <b>Prova gerada em:</b> ${escHtml(data)}</p></div>`;
+  const grade = `<h2 class="secao">RESPOSTAS</h2><div class="grade-gabarito">${questoes.map((q, i) =>
+    `<div><b>${doisDigitos(i + 1)}</b>(${q.correta.toLowerCase()})</div>`).join("")}</div>`;
+  const comentado = `<h2 class="secao">GABARITO COMENTADO</h2>` + questoes.map((q, i) => {
+    const origem = [q.prova, q.capitulo || q.tema].filter(Boolean).join(" · ");
+    const expl = q.comentario || explicacao(q, q.correta);
+    return `<section class="coment">
+      <div class="topo">${i + 1} – Resposta: (${q.correta.toLowerCase()})</div>
+      <div class="origem">${escHtml(origem)}</div>
+      <p class="certa">${escHtml(q.alternativas[q.correta])}</p>
+      ${expl ? `<p class="expl">${escHtml(expl)}</p>` : ""}
+    </section>`;
+  }).join("");
+  abrirImpressao(`Simulado PSCPP - Gabarito - ${arquivo}`, "Simulado PSCPP – Gabarito", rodape, topo + grade + comentado);
+}
+
 // ---------- Tela 1b: novo simulado ----------
 
 function telaNovo() {
@@ -738,6 +908,30 @@ function telaNovo() {
     },
   }, `Iniciar simulado · ${qtd} ${qtd === 1 ? "questão" : "questões"}`);
 
+  // Prova para imprimir: sorteia com as mesmas escolhas e guarda o sorteio,
+  // para que a prova e o gabarito tenham exatamente as mesmas questões.
+  const sortearImpressa = () => {
+    provaImpressa = { questoes: embaralhar(disponiveis).slice(0, qtd), selecao, criada: new Date() };
+    redesenhar();
+  };
+  const plural = (n) => `${n} ${n === 1 ? "questão" : "questões"}`;
+  const cardImpressao = el("div", { class: "card" },
+    el("h2", {}, "Prova para imprimir (PDF)"),
+    el("p", { class: "hint topo-hint" },
+      "Gera uma prova no formato das provas da DPC, com as escolhas acima (matérias, capítulos e número de questões), "
+      + "e o gabarito em um arquivo separado. Cada arquivo abre em uma nova janela; na impressão, escolha “Salvar como PDF”."),
+    provaImpressa
+      ? [
+        el("div", { class: "prova-gerada" },
+          el("strong", {}, `Prova sorteada · ${plural(provaImpressa.questoes.length)}`),
+          el("span", {}, `${nomeProva(provaImpressa.selecao)} · ${formatarData(provaImpressa.criada)}`)),
+        el("div", { class: "botoes-impressao" },
+          el("button", { class: "primary com-ico", onclick: imprimirProva }, icone("pdf"), "Prova (PDF)"),
+          el("button", { class: "com-ico", onclick: imprimirGabarito }, icone("gabarito"), "Gabarito (PDF)"),
+          el("button", { class: "link", onclick: sortearImpressa }, `Sortear outra prova · ${plural(qtd)}`)),
+      ]
+      : el("button", { class: "com-ico", onclick: sortearImpressa }, icone("pdf"), `Gerar prova para imprimir · ${plural(qtd)}`));
+
   mostrar(
     el("button", { class: "link voltar", onclick: () => abrir(telaPainel) }, "← Voltar ao painel"),
     el("h1", {}, "Novo simulado"),
@@ -762,7 +956,8 @@ function telaNovo() {
         el("div", { class: "radio-group" },
           opcaoModo("porPergunta", "A cada pergunta", "Mostra a resposta e as explicações logo após você responder."),
           opcaoModo("final", "Somente no final", "Responda tudo primeiro; o gabarito comentado aparece ao terminar."))),
-      botao));
+      botao),
+    cardImpressao);
 }
 
 function novoEstado(registro, questoes, respostas) {
