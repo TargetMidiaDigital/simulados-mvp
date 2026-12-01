@@ -8,6 +8,7 @@ QUESTOES.push(
     id: "navegacao-28",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 10 – Marés e Correntes de Maré; Correntes Oceânicas",
     enunciado: `O Prático Tavares, ao planejar a entrada de um navio de grande calado em um porto da costa norte do Brasil, consultou a Tabela de Fases da Lua e verificou que a manobra ocorreria em dia de Lua Cheia. Com relação às marés de sizígia e de quadratura e aos tipos de marés, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "As marés de quadratura ocorrem nas situações de Lua Nova e Lua Cheia, quando as atrações gravitacionais da Lua e do Sol atuam em ângulos retos, e são conhecidas como marés de águas vivas.",
@@ -29,6 +30,7 @@ QUESTOES.push(
     id: "navegacao-29",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 10 – Marés e Correntes de Maré; Correntes Oceânicas",
     tipo: "afirmativas",
     enunciado: `O Prático Nogueira, durante a travessia de um canal dragado, comparava as leituras do ecobatímetro com as sondagens representadas na carta náutica do porto. Considere as afirmativas abaixo, relativas aos elementos das marés e aos planos de referência de marés, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -55,6 +57,7 @@ IV) Verdadeira — seção 10.1.7 (parte final): com o NR no MLWS, em geral há 
     id: "navegacao-30",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 10 – Marés e Correntes de Maré; Correntes Oceânicas",
     enunciado: `O Prático Medeiros precisava estimar a maré em um local de maré semidiurna da costa nordeste do Brasil, para o qual não dispunha de previsão nas Tábuas das Marés. No quadro “Informações sobre a Maré” da carta náutica do local, obteve: MHWS = 2,4 m; MHWN = 1,7 m; e Nível Médio (NM/MSL) = 1,3 m acima do Nível de Redução. Pela Tabela de Fases da Lua, verificou que a data de interesse ocorre 3 dias depois do Quarto Crescente (quadratura) e 4 dias antes da Lua Cheia (sizígia). A partir da hora da passagem meridiana da Lua e do Estabelecimento do Porto (HWF&C), já havia determinado que uma das preamares do dia ocorreria às 1030. Empregando o Método Expedito de Previsão (Método do Estabelecimento do Porto), de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), a altura das preamares, a altura das baixa-mares e a hora da baixa-mar seguinte à preamar das 1030 serão, respectivamente:`,
     alternativas: {
       A: "2,1 m; 0,5 m; 1643.",
@@ -76,6 +79,7 @@ IV) Verdadeira — seção 10.1.7 (parte final): com o NR no MLWS, em geral há 
     id: "navegacao-31",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 10 – Marés e Correntes de Maré; Correntes Oceânicas",
     enunciado: `Com relação às correntes de maré e às Cartas de Correntes de Maré, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "As forças geradoras da maré acarretam preliminarmente o movimento horizontal da massa líquida (corrente de maré), do qual resulta o movimento vertical do nível do mar (maré), de modo que as marés e as correntes de maré coexistem como efeitos de uma mesma causa.",
@@ -97,6 +101,7 @@ IV) Verdadeira — seção 10.1.7 (parte final): com o NR no MLWS, em geral há 
     id: "navegacao-32",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 10 – Marés e Correntes de Maré; Correntes Oceânicas",
     enunciado: `O Prático Queiroz, em conversa com o Comandante de um navio que acabara de cruzar o Atlântico Sul, comentava sobre as correntes encontradas durante a travessia. Com relação à circulação geral dos oceanos e às correntes oceânicas, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "A Corrente do Brasil é uma corrente quente e salina, pois provém das regiões equatorial e tropical, ao passo que a Corrente de Benguela, que flui para o norte junto à costa africana, é fria e menos salina, devido à contribuição das águas da região subantártica.",
@@ -118,6 +123,7 @@ IV) Verdadeira — seção 10.1.7 (parte final): com o NR no MLWS, em geral há 
     id: "navegacao-33",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 11 – Instrumentos Náuticos",
     tipo: "sequencia",
     enunciado: `Associe os instrumentos náuticos da coluna A com as descrições da coluna B, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -156,6 +162,7 @@ Sequência: (4) (2) (-) (1) (3) (5).`,
     id: "navegacao-34",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 11 – Instrumentos Náuticos",
     enunciado: `O navio mercante “Serra Azul” vai realizar uma singradura entre dois pontos cuja distância verdadeira (sobre o fundo) é de 120 milhas, mantendo uma velocidade na superfície de 12 nós, em rumo exatamente contrário ao de uma corrente de 2 nós. O navio dispõe de um odômetro de fundo, do tipo eletromagnético, sem erro instrumental. De acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), a velocidade do navio em relação ao fundo, a duração do trajeto e a distância percorrida indicada pelo odômetro ao final da travessia serão, respectivamente:`,
     alternativas: {
       A: "10 nós; 12 horas; 120 milhas.",
@@ -177,6 +184,7 @@ Sequência: (4) (2) (-) (1) (3) (5).`,
     id: "navegacao-35",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 11 – Instrumentos Náuticos",
     enunciado: `O Prático Bastos, conduzindo um navio em um canal de acesso, acompanhava as indicações do ecobatímetro, enquanto um marinheiro guarnecia o prumo de mão. Com relação aos instrumentos para medição de profundidades, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "No ecobatímetro, a profundidade do local é igual à velocidade de propagação do som na água (cerca de 340 metros por segundo) multiplicada pelo intervalo de tempo entre a transmissão do pulso e a recepção do eco refletido no fundo.",
@@ -198,6 +206,7 @@ Sequência: (4) (2) (-) (1) (3) (5).`,
     id: "navegacao-36",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 11 – Instrumentos Náuticos",
     enunciado: `Com relação às cartas náuticas digitais e aos Sistemas Eletrônicos de Exibição de Cartas Náuticas, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "A carta náutica Raster (RNC) é um banco de dados padronizado quanto ao seu conteúdo, estrutura e formato, ao passo que a carta náutica eletrônica (ENC) é a imagem digitalizada e georreferenciada de uma carta náutica em papel, formada por uma matriz de pontos (bitmap).",
@@ -219,6 +228,7 @@ Sequência: (4) (2) (-) (1) (3) (5).`,
     id: "navegacao-37",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 12 – Publicações de Auxílio à Navegação",
     enunciado: `O Prático Siqueira, ao embarcar em um navio mercante, verificou com o Oficial de Náutica as publicações náuticas brasileiras existentes no passadiço. Com relação às publicações de auxílio à navegação editadas pela DHN, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "O Roteiro (publicação DH1) é dividido em três volumes: Costa Norte, da Baía do Oiapoque ao Cabo Calcanhar; Costa Leste, do Cabo Calcanhar ao Cabo de São Tomé; e Costa Sul, do Cabo de São Tomé ao Arroio Chuí.",
@@ -240,6 +250,7 @@ Sequência: (4) (2) (-) (1) (3) (5).`,
     id: "navegacao-38",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 12 – Publicações de Auxílio à Navegação",
     enunciado: `O Prático Lacerda, antes de embarcar para uma manobra, consultou os Avisos-Rádio Náuticos em vigor para a sua Zona de Praticagem. Com relação aos Avisos-Rádio Náuticos, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "O aviso identificado por “S 7021/17” é um Aviso-Rádio Náutico Costeiro, da Costa Sul, número 7021, do ano de 2017.",
@@ -261,6 +272,7 @@ Sequência: (4) (2) (-) (1) (3) (5).`,
     id: "navegacao-39",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 12 – Publicações de Auxílio à Navegação",
     tipo: "afirmativas",
     enunciado: `O Prático Falcão, ao examinar a carta náutica do porto em uso no passadiço, conferiu com o Oficial de Náutica se ela estava atualizada pelo último folheto de Avisos aos Navegantes. Considere as afirmativas abaixo, relativas aos Avisos aos Navegantes (AVGANTES), de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 

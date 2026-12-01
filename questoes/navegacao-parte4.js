@@ -7,6 +7,7 @@ QUESTOES.push(
     id: "navegacao-40",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 13 – Auxílios à Navegação",
     enunciado: `O Prático Tavares, ao consultar a Lista de Faróis para identificar os sinais luminosos da barra de um porto, recordou os termos empregados na descrição das luzes de auxílio à navegação. De acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Período é o intervalo de tempo em que a luz e a obscuridade têm igual duração, na característica de uma luz rítmica.",
@@ -28,6 +29,7 @@ QUESTOES.push(
     id: "navegacao-41",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 13 – Auxílios à Navegação",
     enunciado: `O Prático Medeiros, no passadiço de um navio mercante, com a altura do olho a 16 metros sobre o nível do mar, aguarda avistar um farol de aterragem cujo foco luminoso tem altitude de 81 metros. De acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), o alcance geográfico do farol para esse observador, obtido pela fórmula empregada no cálculo da Tabela de Alcance Geográfico da Lista de Faróis (e não pela fórmula prática simplificada), é de aproximadamente:`,
     alternativas: {
       A: "17,4 milhas náuticas.",
@@ -49,6 +51,7 @@ QUESTOES.push(
     id: "navegacao-42",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 13 – Auxílios à Navegação",
     enunciado: `O Prático Nogueira, conduzindo um navio que vem do mar e demanda um porto brasileiro, seguindo a direção convencional do balizamento, avista, no ponto em que o canal se bifurca, uma boia cônica encarnada com uma faixa larga horizontal verde, exibindo como marca de tope um cone encarnado com o vértice para cima. Considerando o Sistema de Balizamento Marítimo da IALA – Região B, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Trata-se de um sinal de perigo isolado, construído ou fundeado sobre um perigo de dimensões relativamente pequenas, com águas navegáveis em toda a sua volta; à noite, exibe luz branca com grupo de lampejos (2).",
@@ -70,6 +73,7 @@ QUESTOES.push(
     id: "navegacao-43",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 13 – Auxílios à Navegação",
     tipo: "sequencia",
     enunciado: `Associe os sinais do Sistema de Balizamento Marítimo da IALA da coluna A com as descrições da coluna B, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -108,6 +112,7 @@ Sequência: (3) (4) (2) (-) (1) (5).`,
     id: "navegacao-44",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 13 – Auxílios à Navegação",
     enunciado: `Com relação às boias, à Lista de Faróis, ao AIS AtoN, à numeração de balizamentos e à sinalização de pontes, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "As boias podem garrar, afastando-se de suas posições predeterminadas; por isso não se deve navegar pelas boias nem utilizá-las como referência para a obtenção de linhas de posição, devendo suas informações servir apenas para confirmar a navegação.",
@@ -129,6 +134,7 @@ Sequência: (3) (4) (2) (-) (1) (5).`,
     id: "navegacao-45",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 14 – Navegação Radar",
     enunciado: `Com relação ao princípio de funcionamento e às características de um radar de navegação, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "O radar de navegação é, normalmente, um radar de onda contínua, que transmite de forma ininterrupta ondas de frequência muito elevada, sendo os ecos recebidos durante a própria transmissão.",
@@ -150,6 +156,7 @@ Sequência: (3) (4) (2) (-) (1) (5).`,
     id: "navegacao-46",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 14 – Navegação Radar",
     enunciado: `O Prático Barreto, a bordo de um navio cujo radar de navegação opera com largura de pulso de 0,5 microssegundo e feixe com abertura de 2° no plano horizontal, acompanha dois pequenos alvos situados a 6 milhas náuticas do navio. Sabendo que a velocidade de propagação das ondas eletromagnéticas é de 324 jardas por microssegundo e que o poder de discriminação em marcação, em jardas, é dado por dt = 35,3427 (a x L), sendo "a" a largura horizontal do feixe, em graus, e "L" a distância aos alvos, em milhas náuticas, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), o poder de discriminação em distância desse radar e o seu poder de discriminação em marcação na distância considerada são, respectivamente, de aproximadamente:`,
     alternativas: {
       A: "81 jardas e 424 jardas.",
@@ -171,6 +178,7 @@ Sequência: (3) (4) (2) (-) (1) (5).`,
     id: "navegacao-47",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 14 – Navegação Radar",
     tipo: "afirmativas",
     enunciado: `Considere as afirmativas abaixo sobre as características da propagação das ondas radar, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -197,6 +205,7 @@ IV) Falsa — seção 14.1.3, alínea d: a atenuação é maior nas frequências
     id: "navegacao-48",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 14 – Navegação Radar",
     enunciado: `O Prático Figueiredo, observando a tela do radar durante a aproximação a um porto com tráfego intenso, precisa distinguir os ecos verdadeiros das apresentações enganosas. Com relação aos fatores que afetam a interpretação da imagem radar, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "Ecos múltiplos são causados por reflexões múltiplas de pulsos entre o navio e um alvo relativamente próximo, normalmente situado pelo través; o eco falso aparece na mesma marcação que o alvo real, mas em uma distância múltipla da distância correta.",
@@ -218,6 +227,7 @@ IV) Falsa — seção 14.1.3, alínea d: a atenuação é maior nas frequências
     id: "navegacao-49",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 14 – Navegação Radar",
     enunciado: `O Prático Queiroz, navegando em águas restritas sob visibilidade reduzida, utiliza o radar para determinar a posição do navio. Com relação à precisão das distâncias e marcações radar e aos métodos de obtenção da posição, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "As marcações radar são mais precisas que as distâncias radar, razão pela qual o cruzamento de marcações radar é o método que fornece a posição mais precisa.",
@@ -239,6 +249,7 @@ IV) Falsa — seção 14.1.3, alínea d: a atenuação é maior nas frequências
     id: "navegacao-50",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 14 – Navegação Radar",
     tipo: "afirmativas",
     enunciado: `O Prático Sampaio, a bordo de um navio que navega sob visibilidade restrita em área de tráfego intenso, acompanha vários contatos no radar. Considere as afirmativas abaixo sobre o uso do radar para evitar colisão no mar, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 

@@ -8,6 +8,7 @@ QUESTOES.push(
     id: "navegacao-01",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 1 – O Problema Geral da Navegação",
     enunciado: `O Prático Tavares, a bordo do navio-tanque “Rio Doce”, conversava com o Oficial de Quarto sobre os tipos de navegação, as distâncias da costa que os caracterizam e os métodos empregados para determinar a posição do navio. Com relação aos tipos e métodos de navegação, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "A navegação costeira é aquela realizada entre portos, afastada de até 30 milhas náuticas da costa, mas não inferior a 3 milhas, ou em águas com até 100 metros de profundidade, o que ocorrer primeiro.",
@@ -29,6 +30,7 @@ QUESTOES.push(
     id: "navegacao-02",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 1 – O Problema Geral da Navegação",
     enunciado: `Com relação à forma da Terra, aos sistemas geodésicos de referência e às distâncias na superfície da Terra, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "O geoide é o sólido formado pela superfície do nível médio dos mares, supondo-o recobrindo toda a Terra e prolongando-se através dos continentes; é uma superfície equipotencial, mas ainda irregular e sem representação matemática.",
@@ -50,6 +52,7 @@ QUESTOES.push(
     id: "navegacao-03",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 1 – O Problema Geral da Navegação",
     enunciado: `O Prático Medeiros, a bordo do graneleiro “Serra Azul”, que governava no Rumo Verdadeiro (Rv) 310º, observou um farol na Marcação Polar (Mp) 045º BB. De acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), a Marcação Relativa (Mr) e a Marcação Verdadeira (Mv) do farol são, respectivamente:`,
     alternativas: {
       A: "Mr = 045º e Mv = 355º.",
@@ -71,6 +74,7 @@ QUESTOES.push(
     id: "navegacao-04",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 2 – Projeções Cartográficas: a Carta Náutica",
     tipo: "sequencia",
     enunciado: `Associe as projeções cartográficas da coluna A com as descrições da coluna B, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -109,6 +113,7 @@ Sequência: (4) (1) (-) (3) (5) (2).`,
     id: "navegacao-05",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 2 – Projeções Cartográficas: a Carta Náutica",
     enunciado: `Com relação à Projeção de Mercator e ao seu emprego na Cartografia Náutica, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "A Projeção de Mercator é classificada como uma projeção cilíndrica equatorial conforme: cilíndrica, por ser a superfície de projeção um cilindro; equatorial, por ser o cilindro tangente à superfície da Terra no Equador; e conforme, em razão de os ângulos serem representados sem deformação.",
@@ -130,6 +135,7 @@ Sequência: (4) (1) (-) (3) (5) (2).`,
     id: "navegacao-06",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 2 – Projeções Cartográficas: a Carta Náutica",
     enunciado: `O Prático Nogueira, a bordo do navio porta-contêineres “Atlântico Sul”, examinava com o Comandante as cartas náuticas em papel disponíveis para demandar o porto. Com relação à escala e aos elementos representados nas cartas náuticas, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Quanto maior o denominador da escala, maior ela será; assim, uma carta na escala de 1:300.000 permite representação mais detalhada do que uma carta na escala de 1:30.000.",
@@ -151,6 +157,7 @@ Sequência: (4) (1) (-) (3) (5) (2).`,
     id: "navegacao-07",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 2 – Projeções Cartográficas: a Carta Náutica",
     enunciado: `O Prático Bastos embarcou em um navio mercante cujo passadiço era dotado de um Sistema Eletrônico de Apresentação de Cartas e Informações (ECDIS). Com relação às cartas náuticas digitais e aos sistemas eletrônicos de exibição de cartas náuticas, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "A Carta Náutica Eletrônica (ENC) é o arquivo vetorial que apresenta as informações cartográficas náuticas a partir de um banco de dados, permitindo ao utilizador interagir com os seus elementos, que podem ser utilizados para gerar alarmes visuais ou sonoros; por tais atributos, é considerada uma carta náutica “inteligente”.",
@@ -172,6 +179,7 @@ Sequência: (4) (1) (-) (3) (5) (2).`,
     id: "navegacao-08",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 2 – Projeções Cartográficas: a Carta Náutica",
     tipo: "afirmativas",
     enunciado: `Durante a travessia do canal de acesso, o Prático Guimarães comentou com o Encarregado de Navegação os cuidados com a confiança e a atualização das cartas náuticas utilizadas a bordo. Considere as afirmativas abaixo, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -198,6 +206,7 @@ IV) Verdadeira — seção 2.8, alínea b: a atualização não pode ser feita s
     id: "navegacao-09",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 3 – Agulhas Náuticas: Conversões de Rumos e Marcações",
     enunciado: `Com relação ao magnetismo terrestre, à Declinação Magnética e ao Desvio da Agulha, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "A Declinação Magnética é o ângulo entre o Norte Magnético e o Norte da Agulha, sendo variável com a proa do navio; o Desvio da Agulha é o ângulo entre o Norte Verdadeiro e o Norte Magnético no local, variando de lugar para lugar e ao longo do tempo.",
@@ -219,6 +228,7 @@ IV) Verdadeira — seção 2.8, alínea b: a atualização não pode ser feita s
     id: "navegacao-10",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 3 – Agulhas Náuticas: Conversões de Rumos e Marcações",
     enunciado: `Com relação à compensação da Agulha Magnética e à determinação dos seus Desvios, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "Quando um novo navio é incorporado, o Desvio da Agulha Magnética, em qualquer proa, não deve ser superior a 3º; após essa primeira compensação, a agulha deve ser compensada a cada dois anos, no máximo, e, a partir da segunda compensação, o Desvio em qualquer proa não deverá exceder de 5º.",
@@ -240,6 +250,7 @@ IV) Verdadeira — seção 2.8, alínea b: a atualização não pode ser feita s
     id: "navegacao-11",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 3 – Agulhas Náuticas: Conversões de Rumos e Marcações",
     enunciado: `Em 2026, o Prático Siqueira, a bordo do navio “Cabo Branco”, precisou orientar o governo pela Agulha Magnética, em razão de avaria na Agulha Giroscópica. O Rumo Verdadeiro (Rv) traçado na carta náutica era 214º. A carta informava, no interior da rosa-dos-rumos, Declinação Magnética de 21º 20' W (2018), com variação anual de 5' W. Para essa proa, a Curva de Desvios indicava Desvio da Agulha (Dag) de 2º E. De acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), o Rumo Magnético (Rmg) e o Rumo da Agulha (Rag) em que se deve governar são, respectivamente:`,
     alternativas: {
       A: "Rmg = 192º e Rag = 190º.",
@@ -261,6 +272,7 @@ IV) Verdadeira — seção 2.8, alínea b: a atualização não pode ser feita s
     id: "navegacao-12",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 3 – Agulhas Náuticas: Conversões de Rumos e Marcações",
     tipo: "afirmativas",
     enunciado: `O Prático Figueiredo, ao assumir a assessoria da manobra, verificou com o Oficial de Quarto o funcionamento da Agulha Giroscópica do navio. Considere as afirmativas abaixo, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -287,6 +299,7 @@ IV) Falsa — seção 3.3.8: é o contrário. Se a correção teve que ser subtr
     id: "navegacao-13",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 3 – Agulhas Náuticas: Conversões de Rumos e Marcações",
     enunciado: `O Prático Valadares, a bordo do navio “Pedra Branca”, que governava pela Agulha Magnética no Rumo da Agulha (Rag) 250º, em local onde a Declinação Magnética, já atualizada para o ano, era de 18º W, observou um farol na Marcação da Agulha (Mag) 312º. A Tabela de Desvios da agulha indicava, para a proa 250º, Desvio da Agulha (Dag) de 3º W e, para a proa 312º, Desvio da Agulha de 1º E. De acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), a Marcação Verdadeira (Mv) do farol, a ser traçada na carta, e o Rumo Verdadeiro (Rv) do navio são, respectivamente:`,
     alternativas: {
       A: "Mv = 295º e Rv = 229º.",

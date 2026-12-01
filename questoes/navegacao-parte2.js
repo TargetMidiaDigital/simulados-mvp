@@ -10,6 +10,7 @@ QUESTOES.push(
     id: "navegacao-14",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 4 – A Posição no Mar: Navegação Costeira",
     enunciado: `O Prático Medeiros, a bordo do navio mercante “Serra Azul”, que demandava o porto em navegação em águas restritas, conversava com o Oficial de Quarto sobre as linhas de posição (LDP) que seriam empregadas na entrada. Com relação às LDP utilizadas na navegação costeira e na navegação em águas restritas, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "A marcação visual é a LDP de maior precisão, razão pela qual a reta de marcação deve ser sempre prolongada, na carta náutica, até o objeto marcado.",
@@ -31,6 +32,7 @@ QUESTOES.push(
     id: "navegacao-15",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 4 – A Posição no Mar: Navegação Costeira",
     enunciado: `Com relação à linha de posição segmento capaz e à determinação da posição por segmentos capazes, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "A observação, com o sextante, do ângulo horizontal entre dois pontos notáveis representados na carta náutica permite o traçado de uma LDP, que será uma circunferência que passa pelos dois pontos e sobre a qual se encontra o navio.",
@@ -52,6 +54,7 @@ QUESTOES.push(
     id: "navegacao-16",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 4 – A Posição no Mar: Navegação Costeira",
     tipo: "afirmativas",
     enunciado: `O Prático Bittencourt, a bordo de um navio graneleiro em navegação costeira, acompanhava a determinação da posição pelo Oficial de Quarto. Considere as afirmativas abaixo, relativas às técnicas da navegação costeira, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -79,6 +82,7 @@ IV) Falsa — seção 4.5.5: a sequência mais usual é observar primeiro os pon
     id: "navegacao-17",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 4 – A Posição no Mar: Navegação Costeira",
     enunciado: `Com relação aos erros da posição observada, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Erros sistemáticos são aqueles que se reproduzem identicamente toda vez que uma observação é repetida nas mesmas circunstâncias, como os erros instrumentais dos sextantes e radares, e podem ser corrigidos.",
@@ -100,6 +104,7 @@ IV) Falsa — seção 4.5.5: a sequência mais usual é observar primeiro os pon
     id: "navegacao-18",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 5 – Navegação Estimada",
     enunciado: `O Prático Nogueira embarcou no navio mercante “Pedra Branca”, que navega com velocidade constante de 15 nós. Exatamente 2 horas após a última posição observada, mantidos o rumo e a velocidade, o Oficial de Quarto plotou a posição estimada do navio. Aplicando a “regra dos três minutos”, a “regra dos seis minutos” e o valor admitido empiricamente para a consistência da posição estimada, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção que apresenta, respectivamente, a distância percorrida pelo navio em 3 minutos, a distância percorrida em 6 minutos e a consistência dessa posição estimada:`,
     alternativas: {
       A: "150 jardas; 1,5 milha; 3,0 milhas.",
@@ -121,6 +126,7 @@ IV) Falsa — seção 4.5.5: a sequência mais usual é observar primeiro os pon
     id: "navegacao-19",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 5 – Navegação Estimada",
     enunciado: `Com relação às regras para a navegação estimada, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "Uma posição estimada deve ser plotada nas horas inteiras (e nas meias horas), bem como a cada mudança de rumo e a cada mudança de velocidade.",
@@ -142,6 +148,7 @@ IV) Falsa — seção 4.5.5: a sequência mais usual é observar primeiro os pon
     id: "navegacao-20",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 5 – Navegação Estimada",
     enunciado: `Durante a aproximação ao ponto de espera de prático, o Prático Barcelos comparou a posição observada do navio com a posição estimada para o mesmo instante, a fim de avaliar o efeito da corrente. Com relação aos termos empregados na navegação estimada, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Rumo da corrente é a direção de onde vem a corrente, contada a partir do Norte Verdadeiro, de 000° a 360°, no sentido horário.",
@@ -163,6 +170,7 @@ IV) Falsa — seção 4.5.5: a sequência mais usual é observar primeiro os pon
     id: "navegacao-21",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 6 – Determinação da Posição por Marcações Sucessivas",
     enunciado: `O navio mercante “Ponta Negra” navega no rumo verdadeiro 090°, com velocidade constante de 12 nós, em área onde não há corrente. O Oficial de Quarto obteve as seguintes marcações sucessivas de um farol representado na carta náutica da área: às 0800, marcação 117° (marcação polar 27° BE); às 0810, marcação 124° (marcação polar 34° BE); e às 0820, marcação 135° (marcação polar 45° BE). Aplicando as propriedades da Série de Traub, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção que apresenta, respectivamente, a distância do farol pelo través e a hora em que o farol estará pelo través do navio:`,
     alternativas: {
       A: "4,0 milhas; 0840.",
@@ -184,6 +192,7 @@ IV) Falsa — seção 4.5.5: a sequência mais usual é observar primeiro os pon
     id: "navegacao-22",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 6 – Determinação da Posição por Marcações Sucessivas",
     tipo: "afirmativas",
     enunciado: `Navegando ao longo de um trecho de costa em que só era possível identificar, de cada vez, um único ponto notável representado na carta náutica, o Oficial de Quarto passou a determinar a posição por marcações sucessivas. Considere as afirmativas abaixo, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I):
 
@@ -211,6 +220,7 @@ IV) Verdadeira — seção 6.3.4, alínea b, observações finais: havendo corre
     id: "navegacao-23",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 7 – Emprego de Linhas de Posição de Segurança",
     enunciado: `No planejamento da entrada de um navio de grande calado, o Prático Figueiredo verificou que a carta náutica da área havia sido “iluminada” pela equipe de navegação. Com relação ao conceito de navegação de segurança, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Os limites das áreas perigosas assinalados ao se “iluminar” a carta são os mesmos para qualquer navio, pois dependem exclusivamente das profundidades representadas na carta náutica.",
@@ -232,6 +242,7 @@ IV) Verdadeira — seção 6.3.4, alínea b, observações finais: havendo corre
     id: "navegacao-24",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 7 – Emprego de Linhas de Posição de Segurança",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, relativas às linhas de posição de segurança, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), e assinale a opção que apresenta a sequência correta:
 
@@ -260,6 +271,7 @@ Sequência: (V) (F) (V) (F) (V).`,
     id: "navegacao-25",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 8 – Uso dos Dados Táticos do Navio na Navegação em Águas Restritas",
     enunciado: `O Prático Queiroz, antes de iniciar a manobra de entrada, consultou no passadiço as características de manobra (dados táticos) do navio. Com relação à curva de giro e seus elementos, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção correta:`,
     alternativas: {
       A: "Avanço é a distância medida na direção perpendicular ao rumo inicial, desde o ponto em que o leme foi carregado até a proa ter atingido o novo rumo, sendo máximo quando a guinada é de 180°.",
@@ -281,6 +293,7 @@ Sequência: (V) (F) (V) (F) (V).`,
     id: "navegacao-26",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 8 – Uso dos Dados Táticos do Navio na Navegação em Águas Restritas",
     enunciado: `No planejamento da navegação em um canal estreito, a derrota prevista apresenta, em um ponto de inflexão, uma guinada de 55°. A Tabela de Dados Táticos do navio, para a velocidade e o ângulo de leme que serão usados na manobra, fornece os seguintes dados: para guinada de 45°, avanço de 270 jardas e afastamento de 60 jardas; para guinada de 60°, avanço de 310 jardas e afastamento de 110 jardas. Interpolando linearmente entre os dados tabelados, conforme o procedimento para determinação do ponto de guinada descrito por Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção que apresenta, respectivamente, os valores aproximados do avanço e do afastamento para essa guinada:`,
     alternativas: {
       A: "283 jardas e 77 jardas.",
@@ -302,6 +315,7 @@ Sequência: (V) (F) (V) (F) (V).`,
     id: "navegacao-27",
     prova: "Navegação",
     tema: "Navegação",
+    capitulo: "Cap. 8 – Uso dos Dados Táticos do Navio na Navegação em Águas Restritas",
     enunciado: `O Prático Valadares foi designado para conduzir um navio até o ponto de fundeio pré-selecionado em um fundeadouro congestionado. Com relação ao fundeio de precisão, de acordo com Altineu Pires Miguens, no livro Navegação: a Ciência e a Arte (Volume I), assinale a opção INCORRETA:`,
     alternativas: {
       A: "O raio do Círculo de Giro do Navio (CGN) é igual à distância escovém–passadiço mais o comprimento da amarra utilizado, e as posições de controle do fundeio devem, após a plotagem, localizar-se dentro do CGN.",
