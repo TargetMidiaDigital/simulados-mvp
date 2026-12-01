@@ -99,6 +99,19 @@ async function carregarRespostas(simulado_id) {
   return Object.fromEntries(linhas.filter((l) => l.escolhida).map((l) => [l.questao_id, l.escolhida]));
 }
 
+// Ids das questões que o usuário já respondeu (com alternativa marcada) em
+// qualquer simulado, concluído ou não. Em branco não conta como respondida.
+async function carregarJaRespondidas() {
+  const PAGINA = 1000, ids = new Set();
+  for (let de = 0; ; de += PAGINA) {
+    const lote = ouErro(await db.from("respostas").select("questao_id")
+      .not("escolhida", "is", null).order("questao_id").range(de, de + PAGINA - 1));
+    lote.forEach((l) => ids.add(l.questao_id));
+    if (lote.length < PAGINA) break;
+  }
+  return ids;
+}
+
 async function apagarSimulado(id) {
   ouErro(await db.from("simulados").delete().eq("id", id));
 }

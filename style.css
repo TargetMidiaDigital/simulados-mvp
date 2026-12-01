@@ -509,6 +509,7 @@ mark {
 .ponto.respondida { background: var(--primary-bg); border-color: transparent; color: var(--primary); }
 .ponto.certa { background: var(--ok-bg); border-color: transparent; color: var(--ok); }
 .ponto.errada { background: var(--err-bg); border-color: transparent; color: var(--err); }
+.ponto.pulada { border-style: dashed; border-color: var(--muted); }
 .ponto.marcada::after {
   content: "";
   position: absolute;
@@ -549,6 +550,8 @@ mark {
   .q-cabecalho { flex-wrap: wrap; }
   .barra-acoes { padding: 10px 12px; border-radius: 12px; }
   .barra-acoes .contador { display: none; }
+  .barra-acoes { gap: 8px; }
+  .barra-acoes button { padding-inline: 12px; }
 }
 
 /* ---------- Gabarito ---------- */
@@ -999,3 +1002,18 @@ button.com-ico .ico { width: 18px; height: 18px; }
 }
 .prova-gerada span { color: var(--muted); font-size: 0.88rem; }
 .botoes-impressao { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Anterior + Pular, à esquerda da barra da questão */
+.nav-esq { display: flex; gap: 8px; }
+.barra-acoes .pular { color: var(--muted); }
+.barra-acoes .pular:hover { color: var(--primary); }
+.nav-esq button { white-space: nowrap; }
+@media (max-width: 420px) {
+  .nav-esq { gap: 6px; }
+  .barra-acoes button { padding-inline: 10px; }
+}
+@media (max-width: 560px) {
+  /* Sem espaço para os três botões numa linha: o principal desce e ocupa a largura toda */
+  .barra-acoes { flex-wrap: wrap; row-gap: 8px; }
+  .barra-acoes > .primary { flex: 1 0 auto; white-space: nowrap; }
+}

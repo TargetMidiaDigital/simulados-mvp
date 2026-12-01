@@ -14,7 +14,13 @@ const letras = (q) => Object.keys(q.alternativas);
 let estado = null;
 // provas: lista de provas/matérias escolhidas; vazia = todas
 // capitulos: "prova|capítulo" marcados; nenhum marcado numa matéria = todos os capítulos dela
-const config = { provas: [], capitulos: [], qtd: 10, modo: "porPergunta" };
+const config = { provas: [], capitulos: [], qtd: 10, modo: "porPergunta", origem: "todas" }; // origem: "todas" | "ineditas"
+// Ids das questões já respondidas pelo usuário (null = não foi possível carregar)
+let jaRespondidas = null;
+async function atualizarJaRespondidas() {
+  try { jaRespondidas = await carregarJaRespondidas(); }
+  catch (e) { jaRespondidas = null; console.warn("questões respondidas não carregadas:", e.message); }
+}
 
 // ---------- Utilitários de DOM ----------
 
@@ -329,7 +335,7 @@ async function entrarNoApp() {
   montarConta();
   telaMensagem("Carregando questões…");
   try {
-    QUESTOES = await carregarQuestoes();
+    [QUESTOES] = await Promise.all([carregarQuestoes(), atualizarJaRespondidas()]);
   } catch (e) {
     telaMensagem(`Não foi possível carregar as questões: ${e.message}`);
     return;
@@ -612,7 +618,7 @@ function painelConteudo(lista, desempenho) {
           class: "mini apagar", "aria-label": "Apagar simulado", title: "Apagar",
           onclick: async () => {
             if (!confirm("Apagar este simulado do histórico?")) return;
-            try { await apagarSimulado(s.id); abrir(telaPainel); }
+            try { await apagarSimulado(s.id); await atualizarJaRespondidas(); abrir(telaPainel); }
             catch (e) { alert(`Não foi possível apagar: ${e.message}`); }
           },
         }, "🗑")));
@@ -850,8 +856,13 @@ function telaNovo() {
   const comCapitulos = config.provas.filter((p) => capitulosDe(p).length > 0);
   config.capitulos = config.capitulos.filter((k) => comCapitulos.some((p) => k.startsWith(p + "|")));
   const capsMarcados = (p) => capitulosDe(p).filter((c) => config.capitulos.includes(chaveCap(p, c)));
-  const disponiveis = todas ? QUESTOES : QUESTOES.filter((q) => config.provas.includes(q.prova)
+  const daSelecao = todas ? QUESTOES : QUESTOES.filter((q) => config.provas.includes(q.prova)
     && (capsMarcados(q.prova).length === 0 || capsMarcados(q.prova).includes(q.capitulo)));
+  // Todas ou só inéditas (nunca respondidas pelo usuário em nenhum simulado)
+  if (!jaRespondidas) config.origem = "todas";
+  const ineditasDaSelecao = jaRespondidas ? daSelecao.filter((q) => !jaRespondidas.has(q.id)) : daSelecao;
+  const soIneditas = config.origem === "ineditas";
+  const disponiveis = soIneditas ? ineditasDaSelecao : daSelecao;
   const rotuloCap = (c) => c.split(" – ")[0]; // "Cap. 3 – Passage Planning" -> "Cap. 3"
   const comCaps = (p) => capsMarcados(p).length ? `${p} (${capsMarcados(p).map(rotuloCap).join(", ")})` : p;
   const selecao = todas ? MISTA : config.provas.map(comCaps).join(" + "); // gravado no histórico
@@ -891,7 +902,7 @@ function telaNovo() {
     type: "number", id: "qtd", min: 1, max: total, value: qtd, inputmode: "numeric",
     onchange: (e) => { config.qtd = parseInt(e.target.value, 10) || 1; redesenhar(); },
   });
-  const atalhosQtd = [...new Set([10, 20, 40, total])].filter((n) => n <= total).map((n) =>
+  const atalhosQtd = [...new Set([10, 20, 40, total])].filter((n) => n > 0 && n <= total).map((n) =>
     chip(n === qtd, n === total ? `Todas (${total})` : n, () => { config.qtd = n; redesenhar(); }));
 
   const opcaoModo = (valor, titulo, desc) =>
@@ -899,14 +910,32 @@ function telaNovo() {
       el("input", { type: "radio", name: "modo", value: valor, checked: config.modo === valor, onchange: () => { config.modo = valor; } }),
       el("span", {}, titulo, el("small", {}, desc)));
 
+  const semQuestoes = total === 0;
+  const chipOrigem = (valor, rotulo, n, desabilitado) => el("button", {
+    class: "chip" + (config.origem === valor ? " ativo" : ""), "aria-pressed": String(config.origem === valor),
+    disabled: desabilitado, onclick: () => { config.origem = valor; redesenhar(); },
+  }, rotulo, el("span", { class: "chip-n" }, n));
+  const campoOrigem = el("div", { class: "field" },
+    el("div", { class: "label" }, "Quais questões"),
+    el("div", { class: "chips" },
+      chipOrigem("todas", "Todas", daSelecao.length, false),
+      chipOrigem("ineditas", "Inéditas", jaRespondidas ? ineditasDaSelecao.length : "—", !jaRespondidas)),
+    el("div", { class: "hint" },
+      !jaRespondidas ? "Não foi possível consultar seu histórico de respostas; por enquanto, só a opção Todas está disponível."
+        : soIneditas
+          ? (semQuestoes ? "Você já respondeu todas as questões desta seleção. Escolha Todas ou marque outras matérias."
+            : "Só questões que você nunca respondeu, em nenhum simulado. Questões deixadas em branco contam como inéditas.")
+          : `Sorteia entre todas as questões da seleção, inclusive as ${daSelecao.length - ineditasDaSelecao.length} que você já respondeu.`));
+
   const botao = el("button", {
     class: "primary grande",
+    disabled: semQuestoes,
     onclick: async () => {
       botao.disabled = true;
       try { await iniciar(embaralhar(disponiveis).slice(0, qtd), config.modo, selecao); }
       catch (e) { alert(`Não foi possível criar o simulado: ${e.message}`); botao.disabled = false; }
     },
-  }, `Iniciar simulado · ${qtd} ${qtd === 1 ? "questão" : "questões"}`);
+  }, semQuestoes ? "Nenhuma questão inédita nesta seleção" : `Iniciar simulado · ${qtd} ${qtd === 1 ? "questão" : "questões"}`);
 
   // Prova para imprimir: sorteia com as mesmas escolhas e guarda o sorteio,
   // para que a prova e o gabarito tenham exatamente as mesmas questões.
@@ -930,7 +959,7 @@ function telaNovo() {
           el("button", { class: "com-ico", onclick: imprimirGabarito }, icone("gabarito"), "Gabarito (PDF)"),
           el("button", { class: "link", onclick: sortearImpressa }, `Sortear outra prova · ${plural(qtd)}`)),
       ]
-      : el("button", { class: "com-ico", onclick: sortearImpressa }, icone("pdf"), `Gerar prova para imprimir · ${plural(qtd)}`));
+      : el("button", { class: "com-ico", disabled: semQuestoes, onclick: sortearImpressa }, icone("pdf"), `Gerar prova para imprimir · ${plural(qtd)}`));
 
   mostrar(
     el("button", { class: "link voltar", onclick: () => abrir(telaPainel) }, "← Voltar ao painel"),
@@ -947,6 +976,7 @@ function telaNovo() {
           todas ? "Sorteia questões de todas as provas e matérias. Para combinar só algumas, marque as provas e matérias que quiser."
             : `${config.provas.length === 1 ? "Selecionada" : "Selecionadas"}: ${config.provas.map(comCaps).join(", ")} · ${total} ${total === 1 ? "questão disponível" : "questões disponíveis"}.`)),
       campoCapitulos,
+      campoOrigem,
       el("div", { class: "field" },
         el("label", { for: "qtd" }, "Número de questões"),
         el("div", { class: "linha-qtd" }, inputQtd, el("div", { class: "chips" }, atalhosQtd)),
@@ -968,6 +998,7 @@ function novoEstado(registro, questoes, respostas) {
     questoes,
     respostas,           // id da questão -> letra escolhida
     confirmadas: {},     // id da questão -> true (só no modo porPergunta)
+    puladas: {},         // id da questão -> true (pulada sem responder; só no modo porPergunta)
     atual: 0,
     inicio: new Date(registro.iniciado_em).getTime(),
     fim: registro.finalizado_em ? new Date(registro.finalizado_em).getTime() : null,
@@ -1003,7 +1034,12 @@ async function abrirSimulado(registro) {
     estado.salvo = "ok";
     abrir(telaResultado);
   } else {
-    if (registro.modo === "porPergunta") for (const id in respostas) estado.confirmadas[id] = true;
+    if (registro.modo === "porPergunta") {
+      for (const id in respostas) estado.confirmadas[id] = true;
+      // Questões em branco antes da última respondida foram puladas: continuam acessíveis
+      const ultimaResp = questoes.map((q) => !!respostas[q.id]).lastIndexOf(true);
+      questoes.slice(0, ultimaResp).forEach((q) => { if (!respostas[q.id]) estado.puladas[q.id] = true; });
+    }
     const primeira = questoes.findIndex((q) => !respostas[q.id]);
     estado.atual = primeira === -1 ? questoes.length - 1 : primeira;
     abrir(telaQuestao);
@@ -1013,6 +1049,7 @@ async function abrirSimulado(registro) {
 // Grava uma resposta em segundo plano; a gravação final refaz tudo de novo,
 // então uma falha aqui não perde dados.
 function gravarResposta(q) {
+  if (estado.respostas[q.id]) jaRespondidas?.add(q.id);
   salvarResposta(estado.id, q, estado.respostas[q.id]).catch((e) => console.warn("resposta não gravada:", e.message));
 }
 
@@ -1031,11 +1068,27 @@ function irPara(indice) {
   abrir(telaQuestao);
 }
 
-// No modo "a cada pergunta" só se pode ir até a primeira questão não confirmada
+// No modo "a cada pergunta" só se pode ir até a primeira questão ainda não vista
+// (nem confirmada nem pulada); as já confirmadas ou puladas ficam sempre acessíveis.
 function podeIrPara(indice) {
   if (estado.modo === "final") return true;
-  const fronteira = estado.questoes.findIndex((q) => !estado.confirmadas[q.id]);
+  const { questoes, confirmadas, puladas } = estado;
+  const id = questoes[indice].id;
+  if (confirmadas[id] || puladas[id]) return true;
+  const fronteira = questoes.findIndex((q) => !confirmadas[q.id] && !puladas[q.id]);
   return fronteira === -1 || indice <= fronteira;
+}
+
+// Pula a questão atual (fica em branco, pode ser respondida depois): vai para a
+// próxima não confirmada; se não houver adiante, volta para a primeira pendente.
+function pular() {
+  const { questoes, atual, confirmadas } = estado;
+  estado.puladas[questoes[atual].id] = true;
+  const pendente = (i) => i !== atual && !confirmadas[questoes[i].id];
+  const indices = questoes.map((_, i) => i);
+  const alvo = indices.find((i) => i > atual && pendente(i)) ?? indices.find(pendente);
+  if (alvo !== undefined) irPara(alvo);
+  else if (confirm("Esta é a única questão ainda não respondida. Ver o resultado e deixá-la em branco?")) abrir(telaResultado);
 }
 
 function navegador() {
@@ -1044,6 +1097,7 @@ function navegador() {
     let classe = "ponto";
     if (modo === "porPergunta" && confirmadas[q.id]) classe += respostas[q.id] === q.correta ? " certa" : " errada";
     else if (respostas[q.id]) classe += " respondida";
+    else if (estado.puladas[q.id]) classe += " pulada";
     if (marcadas[q.id]) classe += " marcada";
     if (i === atual) classe += " atual";
     return el("button", {
@@ -1097,12 +1151,17 @@ function telaQuestao() {
     if (!revelada) {
       acaoPrimaria = escolhida ? () => { confirmadas[q.id] = true; gravarResposta(q); redesenhar(); } : null;
       botoes = [
-        el("button", { disabled: atual === 0, onclick: () => irPara(atual - 1) }, "Anterior"),
+        el("div", { class: "nav-esq" },
+          el("button", { disabled: atual === 0, onclick: () => irPara(atual - 1) }, "Anterior"),
+          ultima
+            // Na última questão, em vez de pular, já oferece o resultado (respondida ou não)
+            ? el("button", { class: "pular", title: "Encerra o simulado; questões sem resposta contam como em branco", onclick: finalizar }, "Ver resultado")
+            : el("button", { class: "pular", title: "Deixa em branco por enquanto; você pode voltar a ela pela grade de questões", onclick: pular }, "Pular", el("span", { "aria-hidden": "true" }, " →"))),
         contador,
         el("button", { class: "primary", disabled: !escolhida, onclick: acaoPrimaria }, escolhida ? "Confirmar resposta" : "Escolha uma alternativa"),
       ];
     } else {
-      acaoPrimaria = ultima ? () => abrir(telaResultado) : () => irPara(atual + 1);
+      acaoPrimaria = ultima ? finalizar : () => irPara(atual + 1);
       botoes = [
         el("button", { disabled: atual === 0, onclick: () => irPara(atual - 1) }, "Anterior"),
         contador,
@@ -1161,7 +1220,7 @@ function telaQuestao() {
           el("span", { class: "rotulo" }, "Questões"),
           navegador(),
           el("div", { class: "legenda" },
-            modo === "porPergunta" ? [legenda("certa", "Certa"), legenda("errada", "Errada")] : legenda("respondida", "Respondida"),
+            modo === "porPergunta" ? [legenda("certa", "Certa"), legenda("errada", "Errada"), legenda("pulada", "Pulada")] : legenda("respondida", "Respondida"),
             legenda("marcada", "Rever"))),
         el("div", { class: "atalhos-painel" },
           el("span", { class: "rotulo" }, "Atalhos"),
@@ -1247,6 +1306,7 @@ function blocoGabarito(q, escolhida) {
 function gravarResultado() {
   const este = estado;
   este.salvo = "salvando";
+  for (const id in este.respostas) if (este.respostas[id]) jaRespondidas?.add(id);
   finalizarSimulado(este)
     .then(() => { este.salvo = "ok"; })
     .catch((e) => { este.salvo = e.message; })
