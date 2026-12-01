@@ -6,6 +6,7 @@ QUESTOES.push(
     id: "normam311-01",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 1 – Estrutura do Serviço de Praticagem",
     enunciado: "Os Práticos habilitados de determinada Zona de Praticagem indicaram, por maioria, o Prático Antônio como Representante Único do Serviço de Praticagem (RUSP). De acordo com o artigo 1.6 da NORMAM-311/DPC, assinale a opção correta a respeito do RUSP:",
     alternativas: {
       A: "A designação do RUSP é formalizada por meio de Portaria da DPC e terá validade de até 24 meses, sem possibilidade de prorrogação.",
@@ -27,6 +28,7 @@ QUESTOES.push(
     id: "normam311-02",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 1 – Estrutura do Serviço de Praticagem",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, de acordo com o Capítulo 1 (Da Estrutura do Serviço de Praticagem) da NORMAM-311/DPC:
 
@@ -54,6 +56,7 @@ QUESTOES.push(
     id: "normam311-03",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas aos requisitos para participar do Processo Seletivo à Categoria de Praticante de Prático, de acordo com o artigo 2.2 da NORMAM-311/DPC:
 
@@ -80,6 +83,7 @@ IV) Falsa — inciso 2.2.3: o integrante do Grupo de Amadores deve ser, no míni
     id: "normam311-04",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, relativas às etapas do Processo Seletivo à Categoria de Praticante de Prático, de acordo com a NORMAM-311/DPC:
 
@@ -107,6 +111,7 @@ IV) Falsa — inciso 2.2.3: o integrante do Grupo de Amadores deve ser, no míni
     id: "normam311-05",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "O candidato Marcos, do sexo masculino, foi convocado para a 2ª etapa do Processo Seletivo à Categoria de Praticante de Prático. De acordo com o artigo 2.14 da NORMAM-311/DPC, para lograr aprovação no Teste de Suficiência Física, Marcos deverá:",
     alternativas: {
       A: "executar 15 segundos de isometria em barra fixa estática, nadar cinquenta metros em tempo inferior a dois minutos e vinte segundos, permanecer dentro d’água com flutuação positiva por 10 minutos e correr ou caminhar 2.400 metros no tempo máximo de 16 minutos.",
@@ -128,6 +133,7 @@ IV) Falsa — inciso 2.2.3: o integrante do Grupo de Amadores deve ser, no míni
     id: "normam311-06",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "O Prático Renato, habilitado em sua ZP de origem, foi aprovado em Processo Seletivo à Categoria de Praticante de Prático e distribuído para outra ZP, tendo sido publicado no DOU o Edital de Homologação do Resultado Final. De acordo com o artigo 2.22 da NORMAM-311/DPC, assinale a opção correta:",
     alternativas: {
       A: "Renato poderá permanecer certificado como Prático na ZP de origem e como Praticante de Prático na nova ZP, pois a restrição de certificação em uma única ZP aplica-se apenas aos Praticantes de Prático.",
@@ -149,6 +155,7 @@ IV) Falsa — inciso 2.2.3: o integrante do Grupo de Amadores deve ser, no míni
     id: "normam311-07",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas à Qualificação do Praticante de Prático, de acordo com o artigo 2.23 da NORMAM-311/DPC:
 
@@ -175,6 +182,7 @@ IV) Verdadeira — inciso 2.23.6: “Cada Praticante de Prático terá um Práti
     id: "normam311-08",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "A Praticante de Prático Carla concluiu o Programa de Qualificação e obteve avaliação satisfatória da entidade de praticagem que o ministrou. De acordo com o artigo 2.24 da NORMAM-311/DPC, sobre o Exame de Habilitação para Prático, é correto afirmar que:",
     alternativas: {
       A: "a Banca Examinadora será designada e presidida pelo DPC e composta por dois Práticos da ZP, podendo o Prático que atuou como monitor de Carla integrá-la.",
@@ -196,6 +204,7 @@ IV) Verdadeira — inciso 2.23.6: “Cada Praticante de Prático terá um Práti
     id: "normam311-09",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "Sobre a Escala de Rodízio Única de Serviço de Prático (ERU), de acordo com os artigos 2.26 e 2.27 da NORMAM-311/DPC, assinale a opção correta:",
     alternativas: {
       A: "A ERU é estabelecida quadrimestralmente pelo CP e ratificada pelo RUSP, devendo ser disponibilizada na página da Internet da entidade de praticagem.",
@@ -217,6 +226,7 @@ IV) Verdadeira — inciso 2.23.6: “Cada Praticante de Prático terá um Práti
     id: "normam311-10",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, relativas às regras de elaboração da ERU e prevenção da fadiga, de acordo com o artigo 2.27 da NORMAM-311/DPC:
 
@@ -244,6 +254,7 @@ IV) Verdadeira — inciso 2.23.6: “Cada Praticante de Prático terá um Práti
     id: "normam311-11",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "De acordo com o artigo 2.28 da NORMAM-311/DPC, que trata dos deveres do Prático, assinale a opção INCORRETA:",
     alternativas: {
       A: "Compete ao Prático comunicar à CP/DL/AG as variações de profundidade e de correnteza dos rios, canais, barras e portos, principalmente depois de fortes ventos, grandes marés e chuvas prolongadas.",
@@ -265,6 +276,7 @@ IV) Verdadeira — inciso 2.23.6: “Cada Praticante de Prático terá um Práti
     id: "normam311-12",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "Durante a navegação de praticagem no canal de acesso de uma ZP de praticagem obrigatória, o Comandante do navio “Santa Cruz” convenceu-se de que o Prático estava orientando a faina de praticagem de forma perigosa. De acordo com o artigo 2.30 da NORMAM-311/DPC, o Comandante deverá:",
     alternativas: {
       A: "manter o Prático a bordo até o Ponto de Espera de Prático, pois a assessoria do Prático não pode ser dispensada em ZP de praticagem obrigatória, comunicando o fato à CP/DL/AG ao final da faina.",
@@ -286,6 +298,7 @@ IV) Verdadeira — inciso 2.23.6: “Cada Praticante de Prático terá um Práti
     id: "normam311-13",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas à declaração de impraticabilidade e à impossibilidade de embarque do Prático, de acordo com os artigos 2.32 e 2.33 da NORMAM-311/DPC:
 
@@ -312,6 +325,7 @@ IV) Verdadeira — artigo 2.33: o Comandante, sob sua exclusiva responsabilidade
     id: "normam311-14",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "Sobre o afastamento do Prático e do Praticante de Prático, previsto na Seção V do Capítulo 2 (artigos 2.38 e 2.39) da NORMAM-311/DPC, assinale a opção INCORRETA:",
     alternativas: {
       A: "Deixar de exercer a atividade por mais de 24 meses consecutivos é motivo de afastamento definitivo do Prático, não sendo o exercício da atividade caracterizado quando este estiver na condição de Prático Assistente.",
@@ -333,6 +347,7 @@ IV) Verdadeira — artigo 2.33: o Comandante, sob sua exclusiva responsabilidade
     id: "normam311-15",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "O Prático Jorge encerrou uma faina de praticagem às 22h do dia 10 de março. De acordo com o artigo 2.41 da NORMAM-311/DPC, sobre a comprovação das fainas de praticagem realizadas, assinale a opção correta:",
     alternativas: {
       A: "O Comprovante de Faina de Praticagem em papel será preenchido pelo Comandante da embarcação atendida e ficará sob a guarda da atalaia, à disposição da Autoridade Marítima, por um período de cinco anos.",
@@ -354,6 +369,7 @@ IV) Verdadeira — artigo 2.33: o Comandante, sob sua exclusiva responsabilidade
     id: "normam311-16",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "O Prático Sérgio deixou de cumprir o Plano de Manutenção da Habilitação durante três quadrimestres consecutivos, foi afastado temporariamente e, agora, comunicou formalmente ao CP que está pronto para voltar a praticar. De acordo com o artigo 2.43 da NORMAM-311/DPC, o Plano de Recuperação de Habilitação de Sérgio exigirá que ele:",
     alternativas: {
       A: "participe, como Prático assistente, no quadrimestre subsequente, de, no mínimo, 50% do número de fainas previsto no anexo 2-F, sem necessidade de exame médico prévio.",
@@ -375,6 +391,7 @@ IV) Verdadeira — artigo 2.33: o Comandante, sob sua exclusiva responsabilidade
     id: "normam311-17",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "O armador da embarcação “Rio Verde”, de bandeira brasileira, pretende obter Certificado de Isenção de Praticagem para o seu Comandante. De acordo com a Seção VII do Capítulo 2 (artigos 2.44 a 2.46) da NORMAM-311/DPC, assinale a opção INCORRETA:",
     alternativas: {
       A: "O Certificado poderá ser concedido a Comandante de embarcação de bandeira brasileira com comprimento total (LOA) de até cem metros e composta de uma tripulação de, no mínimo, 2/3 de brasileiros, sendo o cálculo feito com base no número total de aquaviários do Cartão de Tripulação de Segurança (CTS).",
@@ -396,6 +413,7 @@ IV) Verdadeira — artigo 2.33: o Comandante, sob sua exclusiva responsabilidade
     id: "normam311-18",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas à lotação de Práticos e ao remanejamento de Prático, de acordo com os artigos 2.48 e 2.50 da NORMAM-311/DPC:
 
@@ -422,6 +440,7 @@ IV) Falsa — inciso 2.50.2, alínea g): a ZP com número de Práticos habilitad
     id: "normam311-19",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, relativas aos exames médico e psicofísico afetos aos Práticos, de acordo com o artigo 2.51 da NORMAM-311/DPC:
 
@@ -449,6 +468,7 @@ IV) Falsa — inciso 2.50.2, alínea g): a ZP com número de Práticos habilitad
     id: "normam311-20",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "O Prático Cláudio, com 52 anos de idade, apresentou ao CP com jurisdição sobre a sua ZP o Laudo de Avaliação Médica e Psicofísica do Prático em janeiro de 2026. De acordo com o artigo 2.51 da NORMAM-311/DPC, assinale a opção correta:",
     alternativas: {
       A: "Cláudio deverá apresentar novo Laudo com periodicidade trienal, contada a partir da data lançada pelo médico no último Laudo apresentado.",
@@ -470,6 +490,7 @@ IV) Falsa — inciso 2.50.2, alínea g): a ZP com número de Práticos habilitad
     id: "normam311-21",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 2 – Dos Práticos",
     enunciado: "Sobre o Curso de Atualização para Práticos (ATPR), de acordo com o artigo 2.52 da NORMAM-311/DPC, assinale a opção correta:",
     alternativas: {
       A: "O Prático deve cursar o ATPR a cada ciclo de três anos, contados a partir de sua criação em janeiro de 2005.",
@@ -491,6 +512,7 @@ IV) Falsa — inciso 2.50.2, alínea g): a ZP com número de Práticos habilitad
     id: "normam311-22",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 3 – Lancha de Prático, Lancha de Apoio e Atalaia",
     enunciado: "De acordo com a Seção I do Capítulo 3 da NORMAM-311/DPC, a respeito da lancha de Prático, assinale a opção INCORRETA:",
     alternativas: {
       A: "A lancha de Prático deverá ter o casco na cor vermelha e a superestrutura na cor branca, com a letra “P” pintada (ou fixada) em ambos os bordos da superestrutura, em tinta preta do tipo refletora, com dimensões mínimas de 30 cm de altura e 15 cm de largura.",
@@ -512,6 +534,7 @@ IV) Falsa — inciso 2.50.2, alínea g): a ZP com número de Práticos habilitad
     id: "normam311-23",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 3 – Lancha de Prático, Lancha de Apoio e Atalaia",
     tipo: "afirmativas",
     enunciado: `Analise as afirmativas abaixo, relativas à lancha de apoio à praticagem e à atalaia, de acordo com as Seções II e III do Capítulo 3 da NORMAM-311/DPC:
 
@@ -538,6 +561,7 @@ IV) Verdadeira — artigo 3.12: a autorização para operação da lancha de apo
     id: "normam311-24",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 4 – Zonas de Praticagem",
     enunciado: "De acordo com o artigo 4.4 da NORMAM-311/DPC, que trata das embarcações dispensadas do Serviço de Praticagem (praticagem facultativa), assinale a opção INCORRETA:",
     alternativas: {
       A: "Estão dispensadas as embarcações de bandeira brasileira com AB até 2000, de qualquer tipo, bem como as classificadas, exclusivamente, para operar na navegação interior e que arvorem bandeira brasileira.",
@@ -559,6 +583,7 @@ IV) Verdadeira — artigo 3.12: a autorização para operação da lancha de apo
     id: "normam311-25",
     prova: "NORMAM-311",
     tema: "Praticagem",
+    capitulo: "Cap. 4 – Zonas de Praticagem",
     tipo: "sequencia",
     enunciado: `Coloque (V) verdadeiro ou (F) falso nas afirmativas abaixo, de acordo com os Capítulos 4 (Das Zonas de Praticagem) e 5 (Cobrança dos Serviços de Praticagem) da NORMAM-311/DPC:
 
